@@ -1,0 +1,2166 @@
+{
+ "format": 1,
+ "name": "Factory roulette",
+ "version": "0.8",
+ "requires": {
+  "layout": 1,
+  "hooks": 1,
+  "client_lua": 1
+ },
+ "parts": [
+  {
+   "kind": "module",
+   "digest": "1d99946ed56065712c409751653b25f8bb16cdd68f3b9ff11dfb8c6a992b687d",
+   "name": "slots.wasm",
+   "fuel_budget": 8000000,
+   "imports": [
+    "Send",
+    "Self",
+    "Store",
+    "StoreWrite",
+    "Random"
+   ]
+  },
+  {
+   "kind": "lua",
+   "digest": "3e1e53513bac3052567bb02be3425139f2f6ab2ab5845ac1b8f36859fe529a95",
+   "name": "panel.lua",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "8a08df4d5905fd9e19725e130aa4c5124e945ab69a1802d71346b593cfc6db66",
+   "path": "weapons/roulette.tdf"
+  },
+  {
+   "kind": "data",
+   "digest": "1f3634781eca00a5d542705af1bb9cb820ff851f511dbbdd3c67820a60685901",
+   "path": "objects3d/armaas.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "146a75ca12efc0e92c8fd2f67a3002685c409b8f1093a50e32c0375c6ea18fd7",
+   "path": "objects3d/armaca.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "064fd811904e19362b9fd7ea5142805c050af83a0ed0d5ba4e19c2380eab33dc",
+   "path": "objects3d/armack.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "9c2616b374f0d0eacd22d92886fc5e6441c3c7b5cdd520beabb4d74dc9808a86",
+   "path": "objects3d/armacsub.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "bfab785eedbd10dbc867fbb11c5fd11791ac9745bdbf0917bd96f5b1e91ea241",
+   "path": "objects3d/armacv.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "bf4029de54d32d45d0973f53efc75053664f4042449a84f2363a891ac439f18e",
+   "path": "objects3d/armamph.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "e8283ca7096431be4212a4e413ebf6016b1fe04d4656ccf6069e125bc7ebc697",
+   "path": "objects3d/armaser.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "a1ed2c1593ab3d37f4cbf368c69a8e61e5070d1d0c58628a794dbba7c7fb5a26",
+   "path": "objects3d/armatlas.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "aa29f03e53f1971eb0b90a4560d9744f6fbd4b409fcf5af065326a61911c960b",
+   "path": "objects3d/armawac.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "21fb7574add6d4537ae78cdc7d6828601f441c1221e9fbc1190f3c1ab45c6225",
+   "path": "objects3d/armbats.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "c93adc1db497cd26d8f1087b588b8493f9ee2697e8730a164fe00ec6f2247035",
+   "path": "objects3d/armbrawl.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "aafc71fcfad65b57677a77ddb99c330d9e886d120a52be7fd70b083f62aeae92",
+   "path": "objects3d/armbull.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "fa6f9e7c06ab042e0543cdd04cf6ba1cb41a20814c1e263d1f1cf4277acc9d6c",
+   "path": "objects3d/armca.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "ab3e2d8e0833e5610638a4d14e2d419dde1272f40680285dc05299532fc137ca",
+   "path": "objects3d/armcarry.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "ae8c5a1f581c3c81cfd2b12fce1232d6913311793c0b4412d447b9ae7c871c0a",
+   "path": "objects3d/armck.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "263e2f986e40be65e9035ad79d6035ca0af2216ada331700c0419296f7c6c35c",
+   "path": "objects3d/armcroc.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "c49bc089674444c97017b7405445f7984ecc6614426da859aa029772483bf533",
+   "path": "objects3d/armcrus.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "3405594985dff5a92035dfee0d60cb089bf3b4ac127c1c137962211eb4208821",
+   "path": "objects3d/armcs.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "f4d4b21e711ab339271f078be3d18cbedcffe1f18a652d0021b010e268c9dfab",
+   "path": "objects3d/armcv.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "3a13986bbe22964eb5bee9973a74953ec34e501832138be84683ca0c656fa513",
+   "path": "objects3d/armdecom.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "3c7daab02fa3c42c82add5a54e32dba25c33d8ddcc15daaafe37c8d8d0582155",
+   "path": "objects3d/armfark.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "b426771b8a9067f484bdbca2c68c8f3aff06be3f40c06a599efd736fbfffea0d",
+   "path": "objects3d/armfast.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "0819cb1030c52c028010e13ba304990e0c3dfb6dff5eb6d2847da12f29fa58de",
+   "path": "objects3d/armfav.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "8a4154c2a64dd3d94357b5ce532cbeef14943379530a1ce42fcf0be304e30526",
+   "path": "objects3d/armfido.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "a1e3249b76331eb9ef4d977b3f8d16118fdb72dcdf7639c0503d4fcecd6ad254",
+   "path": "objects3d/armfig.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "c7e2f4a31d7a8631a4bcc04034af949811c3674da515d74fabe4a4e6257515ad",
+   "path": "objects3d/armflash.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "94909962b37d4d6070656b7db7250a8440efce2e8c550f8fe5678ab2cfeecad8",
+   "path": "objects3d/armflea.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "bf7785ebe8b72df85a284e15658a02d6f483d45e3345770575678c7194f78ec3",
+   "path": "objects3d/armham.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "ea81984b0a08cd1fd167c4f6fee1aef4c87a7a611418dea28ce873eac5c07b25",
+   "path": "objects3d/armhawk.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "f7945f8fc40c0173142dd6734f603277507fa9aa65dbc269cb237299281d6af0",
+   "path": "objects3d/armjam.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "0b64700226401a68128fa8d4552b06d516e5b5b7adf471083bc75e5a9821c416",
+   "path": "objects3d/armjeth.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "f7c1c13ea8f76a22a363d84e5cb5ed1eff8f1145e05e60610ce755544c8eae13",
+   "path": "objects3d/armlance.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "010e8cdd21bda466ec78db467a71336b23d8cdb06bed6a4b7b6a0d72f9d867b9",
+   "path": "objects3d/armlatnk.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "cd7f4318e4c3393ddecd15365613d65914694b0bfe23959696e475c1602a928a",
+   "path": "objects3d/armmanni.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "6abe30aa2c9a36655663eda10f0a84323d5345e39c2eede51de5730eed868592",
+   "path": "objects3d/armmark.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "53f9e3a61eb5e5d152367525ead20a14162d7c2b763bd0fd811176eb5d362944",
+   "path": "objects3d/armmart.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "a3439d9db097fe8005429bf8f5ac78ab47593af79625751365ffd96acfcb4148",
+   "path": "objects3d/armmav.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "533a249683c35567f94ab4c0f7bdd35d591f9f80f8609e80a831f2b6c5b0389f",
+   "path": "objects3d/armmerl.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "9c0157dc0915d72a525ce9a2b7f6217f77156874e8aaff4e1bae53f1365a1734",
+   "path": "objects3d/armmlv.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "0c307e879a8a84bb695a97d18c319405132e1a990dacfaaa5c59e672dadca941",
+   "path": "objects3d/armmship.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "3f9cab26e3327569635e22b4198434dcb8fe512dc0219551b33b7d95f932fd2c",
+   "path": "objects3d/armpeep.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "e59822026765c3d8e24a0bd8a02ab5791e67cb50de4d08cca5a21524205d22c3",
+   "path": "objects3d/armpnix.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "480e5b90b0a27ccd826bdaaf8f77f355ea03fcbe186a41a9baa48ba3477d26d2",
+   "path": "objects3d/armpt.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "635fec5b6ca2828d401a6eba2ebcf8a2d7ba036a9c0e5dadb69f0abd6e9c6010",
+   "path": "objects3d/armpw.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "2e3d57f6c7bfd4ff2a27b439d0c65666889e14e1e6ca5210ac0ce9622c193d30",
+   "path": "objects3d/armrock.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "650f415c05810b67ba7c3afbc2977baaea0582dcb73266016d76427819ad349e",
+   "path": "objects3d/armroy.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "78dcbb51625082ef48ef7ade2739e63bf595470268d13f5d80ef58276ab8cce3",
+   "path": "objects3d/armsam.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "d79d32d38853731745e44803cb01253e39ff8cb4a47210edb9569a3e932d74e7",
+   "path": "objects3d/armscab.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "5c11d7420e45b3efc9e256ae12ba2bb875fb27bc494343b68c26ce3364ca4a44",
+   "path": "objects3d/armscram.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "818259a07a20beb830b4bcd8e75f7a21922ade861ad52a3087f40c36c6f29a77",
+   "path": "objects3d/armseer.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "324bbd20f29e8ea964924970f740a92f2848a49c112efc60172e2528fb2cd1c1",
+   "path": "objects3d/armsjam.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "1a4f1bee5c56d4006481c70d83662fa3fd0b4394ed8cd9af660aa9cffcc3414b",
+   "path": "objects3d/armsnipe.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "0e5d4b5ed700d4842047cff9abc48db04bc3f69c8c85bfe1e412f684b2d5d862",
+   "path": "objects3d/armspid.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "7a3a82dfbf7df6eb1de67af876465b06168578817750e97a15ffac35c19f7bf1",
+   "path": "objects3d/armspy.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "025aa04cc2b09d2fc3781fe55cd133c3875e7bbcf7d9f330a556f6e6337b23fc",
+   "path": "objects3d/armstump.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "8b3bb1b59039cdd0ee6111d07ff1f87a21294d9a75278e6763c171ab7836c5da",
+   "path": "objects3d/armsub.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "74f911ddb21143fa23ee25714e90351a9bedb39ef4a15d926bb38e0df944b675",
+   "path": "objects3d/armsubk.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "7abfb31cc5ee44bd39ba44c273daba9de86120d17be70ddce8331bdb4eb97702",
+   "path": "objects3d/armthund.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "daf482d149822dad82fc93d8bbe1211fe931eac4753949edd4697a5d50f4392e",
+   "path": "objects3d/armtship.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "0b202e62b56c7ebc2ca363bae33b17c6ad075ab006a5b3181c9af36de4259b8d",
+   "path": "objects3d/armvader.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "774ebf95b7fd2181db4de3a373b47c796a3b126962abbdd22ed50189cc213783",
+   "path": "objects3d/armwar.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "dfc5302370549a42dc9fa4e96b29f5b9279a1cc430e51b36f4c898a9966b5616",
+   "path": "objects3d/armyork.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "baec8b0f0f4c43144053519e4dd14ba08e2cfb59da391ea28b0017c6c39d912a",
+   "path": "objects3d/armzeus.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "7d1c92fd020bdd0179f33d74e3913967b6dc23bbcdc18cf8658d3eec661b0594",
+   "path": "objects3d/coraca.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "66bb0876f0f75e1f88560a6c491ad0c659e0892caa254eec2760c2b2447eb170",
+   "path": "objects3d/corack.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "d44b5d81ddb6acff5d3b093be0c4da9669ab2f6e5530cb57dbc2f1d10dcdef13",
+   "path": "objects3d/coracsub.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "8dd7ebbd506cbc3cc5f6521d60a73d3372a16b5b8bbf3c376d762688d6ca2f8d",
+   "path": "objects3d/coracv.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "edeaaac2a029bbe6ac0b227952401c6303cdc2fe36c42e7713cb2927380f41ef",
+   "path": "objects3d/corak.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "8f648f9142e895436fad3f01038b887daee1575ce3ea5089e78729338b0879a8",
+   "path": "objects3d/coramph.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "561b1b6c02dcdfb915d83b4bed3da6ff8aae03da89d15ae71245d5e805dbf7b2",
+   "path": "objects3d/corape.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "ffd89138a71fcf5277bdc241be6acb4fbbd79802d0a892a50c90bd6dac19186b",
+   "path": "objects3d/corarch.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "eae03920729eec36240ae7716207a2f380bebed24963ce8208eff6b9972a43f3",
+   "path": "objects3d/corawac.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "8958264e7c669f03fc3b8e20ef94e3c0e0c3f647a07068a2faf03e4b369f76b4",
+   "path": "objects3d/corbats.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "f1c338cf2f49b540f5663db9ee537c57840b7e59c67ee8a00a1ba9c29831228c",
+   "path": "objects3d/corca.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "e81a3b7d5df7497118690bed5c319cad28c9a50a1f56422ff91f83a167d8b977",
+   "path": "objects3d/corcan.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "d3b42627ec8d4743796f32b078dd692f3c61c2b14dabff742f28a38721991de5",
+   "path": "objects3d/corcarry.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "3225108dccd909598e0f171da2b99967eed3f0db47c55298432b6b4f7f9876e6",
+   "path": "objects3d/corck.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "f6ac8d4cf53aaa22f58fe5b34bd8cae62ee45b825595651b155466c6a06f0b92",
+   "path": "objects3d/corcrash.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "24ab23c7daf664fc77873a303f4da24cc2ced1ac1c22e4c59ad2e2bcc7983595",
+   "path": "objects3d/corcrus.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "344801672d83a01fd09e84c54ef0c6fc1f849f5e250b4afb033aed60dcccaa10",
+   "path": "objects3d/corcs.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "46f9fdb9a45d0c74388e6fc1b1c44ef1b2ad11b5cc7c741ad11ccc65e7253170",
+   "path": "objects3d/corcv.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "cd97460a5bbbb7832b8c70e033bcbbd10cb0c93dd9a0f79ef6608ef5d5e672af",
+   "path": "objects3d/cordecom.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "48cf9440f1d6eb66b4ee35bce64dad629043ec7499ed41b6b0e4d323bb11fbc3",
+   "path": "objects3d/coreter.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "0ce875eee6a81744da777263def6a64b32c582b0eb81d7552a65acfac8fd92ea",
+   "path": "objects3d/corfast.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "004b7f88fbe540aae6c4f56ab0c8f44aa59fb62a5d954b2a5d5f6643c3151fea",
+   "path": "objects3d/corfav.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "2ba03d0cffe49725aca2b96980291bfa6cce40d79700abe8c54fd854dfdca969",
+   "path": "objects3d/corfink.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "2009f991d675038eca38ce64c357930fcd4af59dc3f5ba464a96edc2d5fef183",
+   "path": "objects3d/corgator.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "488750d65232e0c851c3fe21fb9569b7e58231b5a332038577f276f1625658b5",
+   "path": "objects3d/corgol.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "d13b1919f4ce7826fa5c17a6c41dab0a2752377da19167cf371164569d72c29e",
+   "path": "objects3d/corhrk.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "1f60fc8fa1b6045883d778ce2ecf2eeb3e9b28b3a3c0252f5934cbb350993516",
+   "path": "objects3d/corhurc.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "023b758346d21d8502daad2f5f7c12d0ff701ca719ca8f8970d8e1fd945f45c7",
+   "path": "objects3d/corlevlr.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "66cb2441cb033d1b1a02f71cb88aea45e2886b617bfc0a8e4f35a7152c5c3105",
+   "path": "objects3d/cormabm.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "b4e30f564b36fab5b3cc35b53d06ee96998cd2a2903ef3ad0f85a87b952978ba",
+   "path": "objects3d/cormart.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "1bc7f188248ce9d43354573e0cc0713a00ceede89f27030a5069fdd4525465c3",
+   "path": "objects3d/cormist.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "41c7177ec95fdf3daa3c4d42975e002d90e931865d175882d3d9e8f5ee01a33d",
+   "path": "objects3d/cormlv.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "3ff5b4bb8d1fb45c2712b0a4b06758f4cca3080aa6eacba94654653c10d31455",
+   "path": "objects3d/cormort.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "3f79978aa2cb2908d123609df91c797457611a22725c0acc0daadbfb707ac8c0",
+   "path": "objects3d/cormship.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "a852d3ce355dc93d7892762da4b06a9d0c87ab9d6230250305126360b4f11416",
+   "path": "objects3d/cornecro.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "158a575249b318a11125822dfc23501b80e0055bfa28d7bc2c857a26a113e734",
+   "path": "objects3d/corpt.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "7a727e0e9bf8c37a3e68392b8082f3ed126e5883df92c9db5c5c10aa8021d2f4",
+   "path": "objects3d/corpyro.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "f9091671a50fc721191284493450f979b48dbe7ddc617c4073ed7dc4081ac205",
+   "path": "objects3d/corraid.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "80901547933b9b296c4d39b1994b03ede8b8894b194204cf99b3055ef5855b98",
+   "path": "objects3d/correap.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "f4943bd3de725182641f09b6b006fd0aedee3f2d8f4942fe6445ee51c34dd125",
+   "path": "objects3d/corroach.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "c90731cf464e1778d982ed1dfbac67ae08b2ddfe2dda3abf6db03df2ab13cd79",
+   "path": "objects3d/corroy.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "25e8b7bd5f0ebe91d44e8b866cf8195b15769247bba7b58b6af3c1e17793719b",
+   "path": "objects3d/corseal.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "d726cb19cec5d01fdbe4972754ee4e4d65982912e18ac50cefe71ac50e866ed1",
+   "path": "objects3d/corsent.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "93a219be9268ca666b209345469380380540b50f37651732a70aae62dc80a181",
+   "path": "objects3d/corshad.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "b8a45451c290e796ce6aae44b8469672e3b283b9be5a00ae82a20ce63e626c1b",
+   "path": "objects3d/corshark.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "48c96195bf6b9ba857d82bd29f4c460adfa567eab5cd34d39e8f8e7c7d505c99",
+   "path": "objects3d/corsjam.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "fe83c507741be3324d3328beeddc3b95b23e5e4a742e494943356e74f5f26b9d",
+   "path": "objects3d/corspec.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "09ea8e78d7dc4fe126d9d2c2073003506453f35b9e088b84f2663868768339c8",
+   "path": "objects3d/corspy.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "ee81a79161449195da60bb6802a0e9fd778062d9945159c8f9a503a3c301689d",
+   "path": "objects3d/corssub.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "65fe517984c928da350a4515c2cb21e6c56ae268c2a5284ab03938d0903f786a",
+   "path": "objects3d/corstorm.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "fe5b2c980e83ebb13b46d83250dff828d3847e70883656036209762d029c53db",
+   "path": "objects3d/corsub.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "216efe467e39bedbb2a99f75daff8cfcfb95efa1ab99b10831432a7cab1e05c3",
+   "path": "objects3d/corsumo.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "25526396ad50723ebe8b8c56389cc4c0d7d7232ebcc06d826134c997aa6b266b",
+   "path": "objects3d/corthud.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "bfe667f111f0fb7fde953bce7d1dd63ee03a4a1c2c6fc0ab25898dd41846e8b6",
+   "path": "objects3d/cortitan.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "79f89cce4b90bfd04a2759986a44454b0fe6a3837fc8e715fad6de2046f23ed6",
+   "path": "objects3d/cortship.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "c4807f58d0a0d77c95dfc818c541c6b850fc8446c7ea14610ac4c3fd9f37710a",
+   "path": "objects3d/corvalk.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "6b38188ce7455563d01f59c7b7f4d871a47b26398037149cdab2e56e21a284de",
+   "path": "objects3d/corvamp.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "6495f2b5bb1cb857621e7f008b893771195a5d84c01279a284177e499ce2a217",
+   "path": "objects3d/corveng.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "2bdf32328221050230df670d339b1e31a8596a583e5ec0b1ea48d32d38eb0f51",
+   "path": "objects3d/corvoyr.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "aaac191a3de46a3f7224c3679b0e7a564fa5f81e23cefbefe9d22d1a11dbfec8",
+   "path": "objects3d/corvrad.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "df0c253685c595daaae887d7ba4960cbd6019bcedccda4d07ffac7d658ef8d6e",
+   "path": "objects3d/corvroc.3do"
+  },
+  {
+   "kind": "data",
+   "digest": "a771278117f39d0c5f5c1a2c4557351adc3586a306cfba9d01a28a674d0bcf08",
+   "path": "scripts/armaas.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "e6e604c63aab8ad6008084c4c3130ea7892903015c509b4ccccd0d60d77a3e45",
+   "path": "scripts/armaca.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "defad1caf1c37f636c353c5cd7d75553da91cceba849cf873825c5e5a91ba782",
+   "path": "scripts/armack.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "12b003202cd856dfdd6a9e48962e4ace7ec7fbb7ba115afc26108ddfa74a457c",
+   "path": "scripts/armacsub.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "ed0fc01e7861acb8ce80577ec7e6e0e0405a90fad875a5c5971006b29082b898",
+   "path": "scripts/armacv.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "0676ce5374467285376d1937571170a52b1a132008bc8e72bc284038a456db74",
+   "path": "scripts/armamph.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "2d645ae345e0aec19d7630bb89b6c3b4f6ec5502e49b869e52f4990d1fd2478a",
+   "path": "scripts/armaser.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "e405271ce79f2c9754a675d6e300c50f2b41c58f04cdab9bdf924ec0ac74fbbb",
+   "path": "scripts/armatlas.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "edd775d0836a7cb88d42f76495e1d000c68a6865975fa4892ee1993a34dae4be",
+   "path": "scripts/armawac.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "ff280592a87d28ed8b682bd529677bf753626518199c94ed45a1fb82baece041",
+   "path": "scripts/armbats.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "e8903c110c911190b268b9d8320cf59976d27f390010dce1c7ef7a5980f1dd8b",
+   "path": "scripts/armbrawl.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "ac9336179183cf3bd07c7a6db36ebc7cd544f6cd8d9d8c904132682c2fe8dc85",
+   "path": "scripts/armbull.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "7ca7d049c77a417e14f60ed9c1a805bf69c39027db6c9c52ad12cf7051e898d7",
+   "path": "scripts/armca.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "240803d1c6e5f10383221621ee37c521fbbe5964dba0f0127276c7cb55712455",
+   "path": "scripts/armcarry.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "def303dd9cc1ef2d1676c6dfa03f8bf1a61df47d44d8a5958be10d9d6e792b32",
+   "path": "scripts/armck.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "1d3f9178b0a217d66a7790567e52d9b282088c1787d1646078f9266c82e9cc9d",
+   "path": "scripts/armcroc.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "0bf43d845e079405bbbc26491b23cab51605dea9d7a7f96295533580aa3b01d6",
+   "path": "scripts/armcrus.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "4a430aef9762c68132bb83b93a22169d511f7ab56e19e63d8ab120bc7fa9ebfd",
+   "path": "scripts/armcs.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "b765060a2012bdd855e12126246b109451624dd0b1730ea2172f4dc34e7f1c17",
+   "path": "scripts/armcv.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "321f996b8a6d3adb443f31bb3a29687f328481f049ee823c577352f09348a6b4",
+   "path": "scripts/armdecom.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "3233467972b974abb544819b94aea0fa4d902d11bdab2495212f9e1d288edb54",
+   "path": "scripts/armfark.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "facd1fe550b49a46170ae46e2f0d68a59f8e5b686ed75370c4b61591d074c440",
+   "path": "scripts/armfast.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "fbd5d42ad86a246f454d097f8dad5b5de065e1267f126c9b9bcf61ae1d4a7376",
+   "path": "scripts/armfav.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "57f517b83e3f9d8e37b0415edd2ef9c96db3a49843ae025f0811749f48a82f83",
+   "path": "scripts/armfido.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "27d5aeb438d9dd9c0206a3a7913b86265102f7dbc35444bac7ff6494ff97760b",
+   "path": "scripts/armfig.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "7b882ba5413c9ae90c05402d36c729dc3c8e8be2fa76711e64b12a63671b23d0",
+   "path": "scripts/armflash.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "548b6e1973ff2e71d11144580956135ddd74fd29898be00e148956883f6f0d4d",
+   "path": "scripts/armflea.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "631839e90e142a3bbef765b08b873fdd2f66427d9fc354c95e02a13eeab2b162",
+   "path": "scripts/armham.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "eea0d5a47137c108d69702e8a0501535dc293ea0ecdf7e23011fbcdc1bc96b61",
+   "path": "scripts/armhawk.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "639d7919f3c8ccb24594d9480dde5a1226052ca04c8875180d26e2bca49bb38a",
+   "path": "scripts/armjam.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "3c133a6a649c489c7098a89b844d2d892c9482343275d72ca75c6702da4470eb",
+   "path": "scripts/armjeth.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "d7d27a14f5723f959436880fb56ef2bf8f018d80ab6cb534309bdae96d4a8526",
+   "path": "scripts/armlance.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "7acf5a317107e607bab12c5f14a54fe9955db33a6a857c6925fbf66c84810b84",
+   "path": "scripts/armlatnk.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "a43c84aa45e99372892759afe32dc6f063bbc4fe920748fc92d00876e2024619",
+   "path": "scripts/armmanni.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "0fb4b7972fabaf17fa3275b4bce7b0a24555d09a2f4ee98e9f1791571862d97d",
+   "path": "scripts/armmark.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "b2801623171503267820dbd7dc613e42215a3609417f5c7e31647d2d03b7e415",
+   "path": "scripts/armmart.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "9c70769de5d160fc6a1bfe0d3c72fc7b1cc65aa35e0ae52a6e1ac25a41cfe9bf",
+   "path": "scripts/armmav.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "9367077ee70cdc6d8c587d70c7adda3a2c33cc09610ab92d6e880d6e4256ae55",
+   "path": "scripts/armmerl.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "2f81814566f45bf83e3da7c55b4407e52026f6157e091ea5034e52eda22a68c5",
+   "path": "scripts/armmlv.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "dea0a354a9596a9fe8565393036c418920718e7b275896417819ac7eaad52a3e",
+   "path": "scripts/armmship.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "159137aa09f98c39f3e0963dc9e6c02528e98bcbd9de066ca4bcd76b884924d5",
+   "path": "scripts/armpeep.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "ad4328a92acb912ccef711d5d9ea9804848f50c3aa85c34dfd6863d407c2e022",
+   "path": "scripts/armpnix.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "b0fad645564c85794b394d41705c736f01931fb74c22c23600843a99844aee1e",
+   "path": "scripts/armpt.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "c7eb5ca0a29481b5e2e70526b0e600dcad559c4acb1ed5a3a03bd16d5ad31672",
+   "path": "scripts/armpw.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "9c73cca8664821cdeea8835a137c8ecfa554e12c600b630a895eb5040a4f8180",
+   "path": "scripts/armrock.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "1f6058f85ea19c498be824872f19f079a80bda41ae5c40a5fd57a6033f88bf91",
+   "path": "scripts/armroy.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "79dcf167f7d3e8b9c34f0a6e8eab0c711fc9dde394ac0f78b1e0eddea1fa738a",
+   "path": "scripts/armsam.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "af5e2c844a331ffcc0fbfdc8607f8a025445e02426c98f84a7d034aacfb11f96",
+   "path": "scripts/armscab.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "b04c5f0adfcf0b38c827212f27810ba96b927f4b21fc17fa92f85269be55902e",
+   "path": "scripts/armscram.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "38bcfdce8fc1359598ca19273401fa38d2f2b58387787f6a1746ac620d0500eb",
+   "path": "scripts/armseer.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "ae0a47370ec3ab681872ac3195a191b8667e49f13b76a24b81588a679b21ddb8",
+   "path": "scripts/armsjam.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "e575852258ec96dc98068c20b2320dd3f831227c9dba930606acf5382b07f270",
+   "path": "scripts/armsnipe.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "17a66238cef2ce75e0848f6e1c5378fc3d046210b7bbc5addc19a781623752cd",
+   "path": "scripts/armspid.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "9c349a395daa67db753cfbf201b39a53a7535568ad91f3d888694657d8a081b6",
+   "path": "scripts/armspy.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "cf777507291ae57c22f811203025b1d4698e3cc84b54c5863356e1766c6ffa33",
+   "path": "scripts/armstump.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "63fa58f0dda8ae5e861fd0bf0dba4ed70b7c8f1426c40a6c31c10c1ce112d51f",
+   "path": "scripts/armsub.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "486854a058365f1e2af4da1f60584a03411cbbf6ed3cc75ec9375e44666403d7",
+   "path": "scripts/armsubk.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "233556febfa6eac79ef18eac8ea2328c0d9b8b20ad6548b872baa8c8ecd09533",
+   "path": "scripts/armthund.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "61821ced729e04a3d88a65e44de9be2ec432e0b5c33062ac40bf030ae047f826",
+   "path": "scripts/armtship.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "05394777debd7f0ffe11e62ef54902f632f5021e7840bada78d4f39edf488868",
+   "path": "scripts/armvader.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "ad97d2b3cc21f437d8a794f510e40b3bab3331c06c4b4bdac6b8272031e90d2f",
+   "path": "scripts/armwar.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "a6d6da68d5c681aed7ad48321f1dc344f21f8f7ac5285c8fe1ed4714b447702b",
+   "path": "scripts/armyork.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "97e86deb2d816e5f04b3443b5f841244969ac77298d347445bd31f56584b0e5f",
+   "path": "scripts/armzeus.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "ffde3110dc0304a38c7a3031a24f83481e6952eab4165684e2f3d9af9869fce4",
+   "path": "scripts/coraca.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "282422625a57a871b5ed7131c5a2bb00bbf46e1ebcadebdb9d0d60db9de9cc92",
+   "path": "scripts/corack.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "b3eadbfbd38eddb38438dddb51b240fe2e2582598019cfd012c204c0b8d62cc8",
+   "path": "scripts/coracsub.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "c2639e4f89b140a4f48551722222d3063863e439cefe30132d818ad57daee651",
+   "path": "scripts/coracv.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "fbb97d97b7fbd294b66d979e0a828d8ce17e37e48388d93e4cc044bef3163ea6",
+   "path": "scripts/corak.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "e483a9a23849e158ab7f8e7e0787d67c589d0890117524812b1f4baea71b58ad",
+   "path": "scripts/coramph.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "255f6c243e3b6f5fbf1d1e6ff3d7188cbeb568de93fe396f5a3ab465ee8d4ad7",
+   "path": "scripts/corape.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "63992a1feceba67d29e4836b1d2665e01c38de4b15edd43634bee88814ecfefa",
+   "path": "scripts/corarch.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "1b46d85b9f29348a43aea7eb07c8b690d500ae25cebf037c332e18d3a78c7fe1",
+   "path": "scripts/corawac.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "0e98ea92efe8d136bad757f5f185a7c770de0d0eb062c3106d942c30c3bb8863",
+   "path": "scripts/corbats.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "6ab3ac7ea0a7f009ac0d4dbfa3077bba790bb89b8ab5e4960b651d85003a68c6",
+   "path": "scripts/corca.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "64e57d4edf34dcf35e4172c8e7764a5857ff92c8f2bf903a07cf56dd124980ad",
+   "path": "scripts/corcan.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "c4047e2f8e7bc369b0e085000037a03d840ef15b1292d8bff1c870fa1f4147e3",
+   "path": "scripts/corcarry.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "3b67323728f4d1c9434c50e1dcb3529a74a1b91f2f51b855f6118d2a15a26514",
+   "path": "scripts/corck.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "b6fbcb5fc34df990841744e88a620c959187d86c2d72c81f3ba149bdb4dde838",
+   "path": "scripts/corcrash.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "f83a6a2601af281b13fcb67522a880f590fb92874358cce709a6f790869bf96f",
+   "path": "scripts/corcrus.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "2689098017e5f2884ec7828ec91acf79a8d87755e0008d7376ddb58caa363c93",
+   "path": "scripts/corcs.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "2ff237f3a256fe23171b2d8e4f94d8b6c0c1f44414a4fc8acd0e42a083ad21ce",
+   "path": "scripts/corcv.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "b41feaccd0a8f7f0431d17bea772a28c7cb63d4cc9726c88497bfd78231dabd7",
+   "path": "scripts/cordecom.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "9ebded6b884f40bd92c1677b876a9ff55dd69df73f446e33b9eedc52f9c06e72",
+   "path": "scripts/coreter.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "2e52e3b28e9b4fdb34403895ad36a5cc868634a3f0e2971db5ce747aaffdb854",
+   "path": "scripts/corfast.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "9de18d567ef06088e5d06cfa7d7473765ffa0ae139f2418296bb09d25317133a",
+   "path": "scripts/corfav.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "f1fe41a5c2f4f8869b0560949fcbfea2f58883a42f068e6a3e21e021c1176320",
+   "path": "scripts/corfink.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "a436d4db4b020861dcb7706c92bdf0d79d1d05f31c8192de9fc70cf564a8efbe",
+   "path": "scripts/corgator.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "3a59f35d97a8d22c5e8c5428c099919bf2c76ba8c0bd6682dbc63b987f01f144",
+   "path": "scripts/corgol.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "0f147bce2622d2c915aca38a28f31ba8c8562e63b2b1c0fa1f437ef76832dd47",
+   "path": "scripts/corhrk.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "8c1090c874c2a03e73df6172ac38a72aff1e90bfc7eb6472b96b1e173e8a565c",
+   "path": "scripts/corhurc.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "d9594252e269406da77e055bc1d04ca8f9c5d512f7d18e29226fc67ac383c602",
+   "path": "scripts/corlevlr.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "068c218a6bd65a22438a48579e5fc731d7e6e79b5293e5e38d4589b1805dd765",
+   "path": "scripts/cormabm.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "afcff962b34025e83f2f95ecbca67660c322875e41751ad876f473efbb148c2d",
+   "path": "scripts/cormart.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "56b35ef61519623d39b1b2f54f9e2f0974810f42b7f3b097a2f18758d3c53d8f",
+   "path": "scripts/cormist.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "95c0066de16097d0b51932d57666822d88b9bf91ca43c8f81a784c16b3648651",
+   "path": "scripts/cormlv.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "60b6cf75e2bdfe2ec075c6afd29f2cfaca17f4624324d0e75829fb2979056214",
+   "path": "scripts/cormort.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "9cfd305fd1fd886a6dc51249982d5861a8acfb2636cc689e4c6dbb8ed0e4efa8",
+   "path": "scripts/cormship.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "98d9abb87103df9a34e1173cacacddacfe162c8d59c826c955b77a4bf877be05",
+   "path": "scripts/cornecro.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "1351a7384bce904f7e3a857a3468166c7f7f89abc05feb1a11e9a73514137804",
+   "path": "scripts/corpt.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "a629d919c9efb1af3e314d791e89c649aeb28bc028fdfac7333a017914584369",
+   "path": "scripts/corpyro.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "f8732e3aa0134c48e11041e87d9d61ac35eb9ece00ad39b5b72adce7aee1f4c5",
+   "path": "scripts/corraid.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "33142a0ab972df1e60c97133792e3b46e69bbf6d7483e5d057f51085f7f58fec",
+   "path": "scripts/correap.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "49ae53e5bb3a60097ae40214691f1d6b7a0a04e8775de98848e006a3bcd89b48",
+   "path": "scripts/corroach.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "87fba5ce297c2c5c4ca779e654fa24592aefb1db442dc1b2c0cc0ce42638d3c1",
+   "path": "scripts/corroy.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "0142e67c588e3da2a1ef9ca0ca1a53a6deefc8da4b961b98e9c26a6d6e20f86c",
+   "path": "scripts/corseal.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "51fc1ef86b24ee518c1e3211981dad83ca4c6ae640f2558056ff12f2e31e0073",
+   "path": "scripts/corsent.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "1520ecc5741de2b62abf483d8015392b24cf60dae46a9dd11f9b0f03ee0ae01f",
+   "path": "scripts/corshad.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "caae06c8ddc1179b28acd2090862f8f4fde9c0dbb91bb4286be8d02ab6c0479e",
+   "path": "scripts/corshark.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "ae0a47370ec3ab681872ac3195a191b8667e49f13b76a24b81588a679b21ddb8",
+   "path": "scripts/corsjam.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "7a51aa441a930b596230bb15816089e74b53dae75360c5d653e5e232d507ad06",
+   "path": "scripts/corspec.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "4f00ce4c75e87c0aefcc32d99d4d25331e733dcdda3289523a4f40bf209574c2",
+   "path": "scripts/corspy.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "763bb537b38b6b17f30a4279695f3c66c31f56609a37ae1168f084c2f9222e64",
+   "path": "scripts/corssub.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "083db66668cd39cb9a5fe012552c53b284d895262d906bbf906dcc1415ec46f8",
+   "path": "scripts/corstorm.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "2f68d003884906882c1854a7de9c81f5be604aaa9155d5a018e5f8e9a10211e4",
+   "path": "scripts/corsub.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "40b5302923970517edced9db0c68cd423cc2d5c9b7d2e44fafaeebca59788222",
+   "path": "scripts/corsumo.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "2eb46f4f467e066263d677a5aac696b5a47c6b773f52f42b8ed3851f3b86fa99",
+   "path": "scripts/corthud.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "7659652cc8de2afdcf91cb6a73d940cabf4a956922b04d379bfb79caea118b04",
+   "path": "scripts/cortitan.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "ca2b63d2e1cd52991727cf1c0da2d5f3cf60b672088aac77ac051139ad844fd6",
+   "path": "scripts/cortship.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "8b33b33c679dc4c4118cf4320680d19c9c44d415e62d4613672ae79be0c34ba1",
+   "path": "scripts/corvalk.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "00748c6ebbc4b398bec3c423df423745cab9644f3be17b9660dd215d656a9a23",
+   "path": "scripts/corvamp.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "287f6d25e1e242346fcda885cbf94444bed344d8dce8f2b294c67c3bd856fa12",
+   "path": "scripts/corveng.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "9dcb446c5881f7136c569ac9d93008cb16f9177c16a9f5abbcc5d9ee706f330f",
+   "path": "scripts/corvoyr.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "25d1c1943f98774378f8ad355078ee1d0651594ab00cf1d7c46f02a5305c2a1e",
+   "path": "scripts/corvrad.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "1450b97d5a0a11f5ebfe2bf34da689e66be893b25bbee0fee16ccedb014da088",
+   "path": "scripts/corvroc.cob"
+  },
+  {
+   "kind": "data",
+   "digest": "4bd723a351d2560d74b7829830e112541257ce4ddde681f63c8c526860ba5606",
+   "path": "roulette/armaas.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "af0946e5562c4a4558999bd7c3ec1badbabb2d0fd510ab95055feb912d15291e",
+   "path": "roulette/armaca.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "47e9afcb522fb90e5320ebcbb1b3756dbe9e8b22df2add16c36568163f4298a5",
+   "path": "roulette/armack.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "586f795ec70752d76905f34aa81b35bdfea120ee0d2402f94bc7921ed5926697",
+   "path": "roulette/armacsub.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "ae1cdc26ffa1ed0e2c7f3485f4708fd54b0516cdff66778c6b5e51d6eb105fb7",
+   "path": "roulette/armacv.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "7a82939876e64400e903bb3de996c6975a564a9e990c857a306a3238f3df73b2",
+   "path": "roulette/armamph.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "3f4f192753127c3c834e7974828befb126026a61399942a3fa27e1c45f1c3c6c",
+   "path": "roulette/armaser.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "41a3dfa3d7c5e75067ec4ee335529b7d782b34b0241fc4472399b178a3ab9376",
+   "path": "roulette/armatlas.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "2cdd2287ef47bb58ffb89299de5a03ee090b35192c3c4e312d9cfb07ac1b5139",
+   "path": "roulette/armawac.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "bef6c738bb2ddedd24c2b8284b158491ac4f1c863bc613fa15cc6002bbc4d4c9",
+   "path": "roulette/armbats.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "5442f7634e676578996fc9b8f3df67c364cf563e51f5c8b1d0c444c46dd04537",
+   "path": "roulette/armbrawl.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "18dba944b5554b00d709ac74de9174fdcc682c161d3aa381f06d0a9ac5f0d5cb",
+   "path": "roulette/armbull.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "2c9fd644c4486e445a88ce6558fbcc4cf217bc0721f080414629672a97f52772",
+   "path": "roulette/armca.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "e76a644c0fe97fc5f846d8d7c27a36374826af288efb36918a032e507fbe03d9",
+   "path": "roulette/armcarry.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "0040e072def9ecbf8bbfb69679f277ff3e01e8b3a3317f3a432105ed47b3d579",
+   "path": "roulette/armck.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "5211b855ed24bf92b218feadf77ce11969a6aed396afcec7a29bf58b4ffb7845",
+   "path": "roulette/armcroc.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "d76a5c2c586f90c3af816250dbbc572aa13c30c946d392143b2fa0ba49411366",
+   "path": "roulette/armcrus.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "d71ad3194a4d0fd1e394c7d33d74d24621640e85d6ebd9897b6a6e91eed67f1a",
+   "path": "roulette/armcs.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "3aec7cd4c0ba23184091b6d7311d8e82aff5dfd63f1c49c26cb530e3a1b0931b",
+   "path": "roulette/armcv.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "1c1deefcfc8998d9da5eaece14cae8cd0e1e98793705bf6398e20b2a03954bfe",
+   "path": "roulette/armdecom.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "640e0e1711e0e6848818d25704220d511cc9bd4ffd6fcbe10e8231383531f287",
+   "path": "roulette/armfark.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "b635a6db3ac753fa18e2ea92c1684af3ecf495a8c2a580ec1870a657a78694c3",
+   "path": "roulette/armfast.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "a8e6370b18816d64122db0c03f1c83a974720d3688bc180bb71e9771693f9015",
+   "path": "roulette/armfav.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "fd26c5ab3d1feca5fa5d969b8804999b53059084f44d965ba173546859b08834",
+   "path": "roulette/armfido.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "be8baa541d79016138ab74760bb6e2db64ba097cea59f35a5fc0286937a184f8",
+   "path": "roulette/armfig.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "486171e79d12f752082f8a89f0c84993c0483b8fc77cd88e6c8b5737507bd1f0",
+   "path": "roulette/armflash.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "13a74a28e34da0ba1c5c48ac0833f5a0099d7700905079c5a8504fe082f2c4d4",
+   "path": "roulette/armflea.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "8adaaa436bc3dd02b9d09b5dde105b8f9ce3046aedaa9e3ff033b1c2b8e50d1e",
+   "path": "roulette/armham.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "84712313cdc5cf44f58917218fb385bc54b7c491632ca2b5d18626f58b2bf803",
+   "path": "roulette/armhawk.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "e1cc76a8bfc6fbe139b0374d6751835564fc16067225fbd5d23c72de2b49bb30",
+   "path": "roulette/armjam.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "dfe5ad5fe2a692d01666d49abd4fd64f512aea90119a0c34bca8cfc092b8e81e",
+   "path": "roulette/armjeth.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "2c9baed08f053377f23a04783caa173f3f90a1532dd4882d45d0bf68616e6da5",
+   "path": "roulette/armlance.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "7e139676f884246325c1214a344193840dbfd1c1c9bc610311a741555ee177e8",
+   "path": "roulette/armlatnk.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "61431efedfa7a40e8b5b428893716b0af3fb71d4a1bea80943ea4abb28dfb831",
+   "path": "roulette/armmanni.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "d257979951be94de46fdb98add83416c49d9ccf0465c8decb8346ed5b7a376cc",
+   "path": "roulette/armmark.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "6f14dfb1a626cac7e462b040d32a729ab55d9398e151e1f0ffc0b982a902a7c6",
+   "path": "roulette/armmart.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "1b09a436e8a96e501821f5d4e585b8060ef4cad29b8613f5e1c019769bfc35ca",
+   "path": "roulette/armmav.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "4995d498978429e23c4ae9b18a1bf3c9637260debe78a71a3b62ddeb6738a5f6",
+   "path": "roulette/armmerl.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "9f0d8c4643464216a7bf6946c8f385dfc0db33559debb79c2ac0eb7db64432f8",
+   "path": "roulette/armmlv.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "79b9307c2050f00f94272b118ae2f0e70d7e40c5d80f9f6f999daf6e0bec16c2",
+   "path": "roulette/armmship.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "3fc39e26474777f9bf91031fb73c8120e8f97d002d99870fb7ba3c849ff6d89c",
+   "path": "roulette/armpeep.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "c6d2704b41cc0c1800c9d7b98f63060fa7472e7682bb270b8c8aca4a551b324b",
+   "path": "roulette/armpnix.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "b5c361906543f4e9927a20256ccda3d423b575067c04ee749b311b9f688e8eed",
+   "path": "roulette/armpt.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "384c66eb45a2a46818cebde5bf1048fba753897e9258abdaeba137929dcab3d6",
+   "path": "roulette/armpw.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "8271c539ce6398b182f3410bc9d3d4ab05962b6362d688f478b1dec9f33006b9",
+   "path": "roulette/armrock.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "ecaddb8d95ea34616f4a7c50618aaa3f52b289794959689afb9763bfb05e8468",
+   "path": "roulette/armroy.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "54a5258b77e152bd8ea67da597632121009c5e6f41b3ba6f30fb6ab9b9a90ea4",
+   "path": "roulette/armsam.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "18298d7116d3745d0df841733935f552390fb44dad570688619a1605d7bb4a80",
+   "path": "roulette/armscab.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "79219d14b48b5900ecca243671d78a29e030cf3cd2744e0a2a94f0fe4dd1dbe6",
+   "path": "roulette/armscram.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "ef58dcf155f924e36d0d6cfa5a61d45a0a2a1a517b63f753c98f88d2a3e50d18",
+   "path": "roulette/armseer.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "0489d4e62d72e3c0b2e14607c0d03f2a972592a3640939168437fe208e0c2100",
+   "path": "roulette/armsjam.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "cd7a0929ac4b5ecb2f33cc37493c09160b4bfffb6458af04ebdf1e6a3b926d24",
+   "path": "roulette/armsnipe.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "c15fb049a1779ceee50dfff0b944187f049e66ac8c86c062f6f59df1389fbd84",
+   "path": "roulette/armspid.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "0b73572d5649626f1d089e23da51b1a64e51c869aaa0f0444ddd038edee1c674",
+   "path": "roulette/armspy.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "448d26a01c4f333c78c46a21e39a7d0d33792530093682c67dbb41cab3d01a75",
+   "path": "roulette/armstump.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "c26f596b4c1175e585a5359347ae1d7d647a9e1383f043caa2e7252699f571f2",
+   "path": "roulette/armsub.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "63a5597936ba9552a10e1df42def23aa4b29e168b90092128b0910d018135ff4",
+   "path": "roulette/armsubk.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "3b65ef486225a43e4b56c0e5e0db98df33e9e00ca5a905752d2322493395e3e1",
+   "path": "roulette/armthund.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "52412e2fdf34f9938486fda738cecbb4b82395c5829420ef2409049bb088e9dc",
+   "path": "roulette/armtship.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "1c52063684c60b4e9d51370b81e7e0fa3ddc0dd9f207790fea4d5f85175f65f7",
+   "path": "roulette/armvader.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "92ca3cc7c8eb590e22fd47324be04c0629dd0095aadb7ae2b90080c1ec388aca",
+   "path": "roulette/armwar.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "d71f336b4eb9806e0abbe27970c593ae7f35138336832c5c10eb3d196dff7d19",
+   "path": "roulette/armyork.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "4142fcb07638df88169e1b9894d343567af5e90f65540d62c393aa140770b96c",
+   "path": "roulette/armzeus.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "318306b0d6cafc27bf0f7ac76322177469a7deb437d7637f90733e80b3f32c76",
+   "path": "roulette/buy0.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "c2ade11986504095f95f1aadc8c8d17c52bcc413b3b25296ef6d668132819ffc",
+   "path": "roulette/buy1.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "eea9bb865717ddd4bbc1c504f36ac3ffd979bacbc3c3e18849e343ee08a1318f",
+   "path": "roulette/buy2.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "140d4afaad1e8a0656b882de46bdb208045bf2b288d09037caadbb7e39353210",
+   "path": "roulette/coraca.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "999b645faf305eb66eb8b35aa627512bce392ab102bed4dbab492e1890170284",
+   "path": "roulette/corack.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "daae4a160dc1c8fce60577b5bc3a2824a004ca1db652041ceff19c9154db6ff9",
+   "path": "roulette/coracsub.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "cc01b4e82af8a9d20e5f1069958a48bdac2e53b18ee5dcd909a8a93e2bbbfa92",
+   "path": "roulette/coracv.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "40ac3e1af144cf9dc60f0e2538903f6c11b79f5a7b2665d5185296f9782a0b34",
+   "path": "roulette/corak.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "3312961e0bde9044e75df3aea75e84c7b64bbf37e0b4bc78dd31d7166d875bbd",
+   "path": "roulette/coramph.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "a0645898c836d76aaebbc625e55d8eaca41c33c52402f21c2d5236f8a7dc1847",
+   "path": "roulette/corape.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "eeb7c21afd018fb133851c6e9a99a480c49bb83e66b86a3d8898053b253648a3",
+   "path": "roulette/corarch.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "72dda2cb8041e8f2254e726eef84c46ed6ae2c584604ef8fa15851dc7d6ec8d1",
+   "path": "roulette/corawac.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "17ddc58cac77d6560c77b31d0fab8e939274f433c117ccbadf9e0fec14d53993",
+   "path": "roulette/corbats.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "e6678a1e78fde4cf80a61953b38d9f6c7f6d665b8ee1607b5543b42b144128c8",
+   "path": "roulette/corca.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "a230ed44bc051b12e54e66cf43f128494ea3d931bf019af53790a42d1c683d0a",
+   "path": "roulette/corcan.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "bef5336bc7d9b622d8080c6eb2d582d42c201a8476b5ea790073ea0fffaafe6f",
+   "path": "roulette/corcarry.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "14bd28bb923b26481c21f5860582807c7e2dce0f88258fcc85a983af4ad02e1e",
+   "path": "roulette/corck.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "ba76bde50199738ee2100ace5c6b86dc43b40aac43bdea19515ea6b864fae837",
+   "path": "roulette/corcrash.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "081b7366cd97fbbc9146883b86ecc3b1256fbe820fd0e7b482270cb23753f235",
+   "path": "roulette/corcrus.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "3cb568033e45ad27e7e6852fc1b506842cbbccb57a9f05946d30d6b967bfa21f",
+   "path": "roulette/corcs.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "69620b8125440a087d6dfb1edf1566aa58a5b63aca2b75801bf09674677809c8",
+   "path": "roulette/corcv.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "f24e0f303f93023871fafb31d58dd6d8880b2a3e1c8666f0906a4d5d33cab723",
+   "path": "roulette/cordecom.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "3131dc2569a62e5f0ff7649b203e8bd55150fe1aa24a614276024ebd23f229b4",
+   "path": "roulette/coreter.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "9d9208983af4a9e89d99cb88779581a6ff59301c8a69b99071f86b300c3249b5",
+   "path": "roulette/corfast.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "10250c212280e69b4c8a06431f1247cb70d50d7fbd61471d7e23e61d9f3a494d",
+   "path": "roulette/corfav.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "541394013f4ccc965d542c7b4198dea2b4d037009cc044ec41ebc0a49baef4b8",
+   "path": "roulette/corfink.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "4632fd797ee8a0d84b251d8ed720380905707da0ec053f5a872cacc3c72f14fb",
+   "path": "roulette/corgator.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "83f9edd3f25f51778810c2e7eecddb18a2fd9380c128c17d107328dcf2639ed8",
+   "path": "roulette/corgol.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "009fc9654eaa4ecea5ca6e5eec532f9224a2387839875914eda7b09acde42ee2",
+   "path": "roulette/corhrk.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "ad713bc974f0fed602d49c9db449338c2752d63c7f0209fccd026ed31ae8d58d",
+   "path": "roulette/corhurc.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "9bcf4ed14cba3ad34ec3406bf8a4528b33ed9690f9df5db2490ee7f40d96e944",
+   "path": "roulette/corlevlr.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "57eb5994c9221de78762127be07c1d59425019220dad8af9d05888f7fbc33b19",
+   "path": "roulette/cormabm.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "b0b9c18a439ef57cf5c302ddf6b7ea89bde9d28d2ae610d54de87e3a943310f1",
+   "path": "roulette/cormart.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "a08a71610fe22a0c2fa2caae9dfc96e2f7151a541f0f5ceaeed5f3204977874d",
+   "path": "roulette/cormist.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "859d89f108c6b07dc28512da54b912a2c2df65af76dfd7b9333343c82500ee3c",
+   "path": "roulette/cormlv.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "8f6b1460d89c5271e8049cf6e784bb7fa418e84dd264f061174ed1f0e190e69a",
+   "path": "roulette/cormort.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "b90a4d8498e8b4a9973eedb8134cf1076030fe42c3b35be5c74c28977cbf9937",
+   "path": "roulette/cormship.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "ff94dd40acbc1cce975da4c6fd1e88e661c24bb5d3e87d5f9b025ddd2260851e",
+   "path": "roulette/cornecro.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "17b6c90bf720732e06d29fb0d88b798ff9707451be7545a3fc17813f32c9a44a",
+   "path": "roulette/corpt.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "947f2876f2c3ba5e82896c3fcb2302530605975910493a98eb3de51e38f7ac00",
+   "path": "roulette/corpyro.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "d198fe2406218aa7c7c3019e6e94818b47a817020836ec0bc643ec307732d8c6",
+   "path": "roulette/corraid.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "a727971e4a95c77c3b64c33b4e4b5916e0345806bf3fcaf1ebad7442e25f8fdd",
+   "path": "roulette/correap.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "6bfddcb9897248ac29518beadf55b5db9eb6334f41dd324fe47afcf693d01446",
+   "path": "roulette/corroach.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "b11f7b4ef847e2f397746709467ef543546313b8554640cae71b3a485c0fcb8e",
+   "path": "roulette/corroy.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "22e230bca714e0739e7bf31d4b13acfcc1e079413bf94ad82f8cc91608ca25e2",
+   "path": "roulette/corseal.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "dfa1030054105ac19bd1c0dedd31ac76458270312c2425292375d4aa9f8a7ef3",
+   "path": "roulette/corsent.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "c82bd9a1b4c100f20ac10f777914543b53df3061c0866d13bd8b43e053da7a57",
+   "path": "roulette/corshad.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "7ac56a9d3be2eb6f20e56367512b439028e8622e90c7e7ecafcbdc42d44fc677",
+   "path": "roulette/corshark.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "13e2145511820e553cc25e9cde823003230216b7a55b6e0b540a973bd4c23373",
+   "path": "roulette/corsjam.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "3d24242202e9f307e96c2da67c1866d88400e2065c0e7509d2d5426559c801ae",
+   "path": "roulette/corspec.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "bbf974030d979b7f7cf2de4c2fef35d2fabab93243777ed90de937a83ef0851d",
+   "path": "roulette/corspy.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "6f0827adcb866d1b53fbc0497d29c810f72bc28f083d2df1aac722d12c1d996f",
+   "path": "roulette/corssub.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "81d563098dc9c2889bcf78c5807e35dba7e0b2db4379d8d9820a65be722b76d8",
+   "path": "roulette/corstorm.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "4d652984231027b3373bf689bf50682b9a918e4711ba9b5d88bec0e8e54180a7",
+   "path": "roulette/corsub.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "e6e90d2d0416288708529e4909ed61c848af37392ef2e04e172af764c902b2db",
+   "path": "roulette/corsumo.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "8a7d3a258fca454d5936065a34f3cb14ea740f271fc752354616c00537fcdadd",
+   "path": "roulette/corthud.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "5edc32799a2557f1b27982337595322cd757b33175c64ce2efd470c4cdfb5f8d",
+   "path": "roulette/cortitan.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "2d9905636aef97502a41b83eec6af0274a594aca8e52e3feccbf82a12c23d888",
+   "path": "roulette/cortship.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "a3353adf84d25e5adb93bbfa3f4a2845d1cd65bb40c1426b6bcafd83eec874f7",
+   "path": "roulette/corvalk.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "c204a8f60d6ac3c54da1d0ec1437b5e9faa330778cf2e1c30c6d1e9422aa514b",
+   "path": "roulette/corvamp.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "a0e736d29ed1532e791783f6bac8c460bf27d068bfda760c6cf5ac9d6ff424da",
+   "path": "roulette/corveng.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "60115df1c8301bd8186f079a0f495bb08821a8ada69e7626c8688457a3789f36",
+   "path": "roulette/corvoyr.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "41861eeee334ee664436a0ee73ed1e889ed0dadf77efbb3347a467cda485163f",
+   "path": "roulette/corvrad.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "d9ab90fb40ed75bbb23c9aafca5e62ad35f6beefad0f999fe2079f64cdcf69d7",
+   "path": "roulette/corvroc.gaf",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "6bc69147a6a296e0b0d4e916b942628f85ff1c3844d685dc8b4607af6cf7cecd",
+   "path": "roulette/door0.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "06eebda7d907d0883d972f7dac8e8f8898b6b9c375b6cfeb2bd8fede380f0f02",
+   "path": "roulette/door1.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "06eebda7d907d0883d972f7dac8e8f8898b6b9c375b6cfeb2bd8fede380f0f02",
+   "path": "roulette/door2.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "527f98679b38b23761ad0b47475699f3f1f34aad08bf524b420b5bb231375451",
+   "path": "roulette/door3.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "27a80b502e9139d9aec92c7855083e7cd735a2ebee0f15210ee9bc2da46e9aac",
+   "path": "roulette/door4.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "efbda9805168dbcf54370f4d05986b04216a6d0f50c31580e01765c7e8fc6eb1",
+   "path": "roulette/door5.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "b7b8d56d299c4472a62d060329969131baeec909c1fc069022e1a0f606bc7162",
+   "path": "roulette/door6.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "d09523b6c2a04ab13d83eb840c05899018924a639889a9d93fb56a7d7fe261ee",
+   "path": "roulette/door7.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "24b0a7d392ddcedb350080dea56870607e8821a005260f269c7e296419ddeeeb",
+   "path": "roulette/door8.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "77b2e3c8c7f388560f3fd01736625955b32df1a7ee03acea8a0c1e8085d42212",
+   "path": "roulette/roll0.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "6bdb7cdcf55fd4ab0e844d536444716fa7df9932972c87983e790cb47540b93a",
+   "path": "roulette/roll1.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "94c0dc1c92ba3d8fd9fbe012fd67685e88a3f4c4c10ea366c0facd16cbf654be",
+   "path": "roulette/roll2.pcx",
+   "synced": false
+  }
+ ],
+ "hooks": [
+  {
+   "hook": "GameFrame",
+   "part": "slots.wasm",
+   "export": "on_frame"
+  },
+  {
+   "hook": "UnitCreated",
+   "part": "slots.wasm",
+   "export": "on_created"
+  },
+  {
+   "hook": "UnitDestroyed",
+   "part": "slots.wasm",
+   "export": "on_destroyed"
+  },
+  {
+   "hook": "UnitFinished",
+   "part": "slots.wasm",
+   "export": "on_finished"
+  },
+  {
+   "hook": "DamageAmount",
+   "part": "slots.wasm",
+   "export": "on_damage"
+  },
+  {
+   "hook": "VeterancyLevel",
+   "part": "slots.wasm",
+   "export": "on_level"
+  },
+  {
+   "hook": "WeaponFired",
+   "part": "slots.wasm",
+   "export": "on_fired"
+  },
+  {
+   "hook": "CanFire",
+   "part": "slots.wasm",
+   "export": "on_may_fire"
+  }
+ ],
+ "sends": [
+  2,
+  4,
+  256,
+  266,
+  288,
+  289,
+  295,
+  296,
+  364,
+  366,
+  416
+ ],
+ "store": 163840
+}

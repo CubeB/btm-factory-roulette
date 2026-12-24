@@ -1,0 +1,28 @@
+[ROULETTE_LATCH]
+	{
+	ID=233;
+	name=Shutter latch;
+	lineofsight=1;
+	weapontimer=0;
+	noexplode=1;
+	range=1;
+	soundstart=butoptn;
+	[DAMAGE]
+		{
+		default=0;
+		}
+	}
+[ROULETTE_SERVO]
+	{
+	ID=234;
+	name=Shutter servo;
+	lineofsight=1;
+	weapontimer=0;
+	noexplode=1;
+	range=1;
+	soundstart=servsml6;
+	[DAMAGE]
+		{
+		default=0;
+		}
+	}

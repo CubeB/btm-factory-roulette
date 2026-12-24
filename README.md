@@ -1,0 +1,22 @@
+# Factory roulette
+
+A mod for Total Annihilation, played with [btm](https://github.com/ozgb/btm) 0.2.0 or later. Your factories no longer build a fixed list
+of units: you roll for them.
+
+- Each type of factory starts with its construction unit and one plain unit. All of your factories of that type share their slots.
+- **Buy** opens a slot and rolls a unit for it. **Roll** swaps one. Both cost metal and energy.
+- A rolled unit is Scrap, Standard, Refined, Advanced, Prototype or Legendary. Its modifiers (damage, armour, fire rate, speed,
+  self-repair, build speed) show in its name and on its model.
+- One Roll in ten is a better construction unit.
+- Units earn ranks at 3, 8 and 15 kills. A Legendary's kills count twice.
+
+It covers the Level 1 and Level 2 Kbot labs, vehicle plants, aircraft plants and shipyards of both sides: 124 units. Hovercraft, seaplanes and
+the Krogoth Gantry are as in the normal game. Saved games are untested, and a computer opponent doesn't roll.
+
+You need your own copy of Total Annihilation, and everyone in a match needs the same version of the mod.
+
+- With [btm-lobby](https://github.com/ozgb/btm-lobby): find "Factory roulette" under Mods and add it to the room.
+- By hand: load the [`factory-roulette/`](factory-roulette) folder as btm's
+  [user guide](https://github.com/ozgb/btm/blob/v0.2.0/USER_GUIDE.md#loading-a-mod) says, with `--mod-set`.
+
+The game, and the models, scripts, pictures and sounds that the mod is made from: Total Annihilation, by Cavedog Entertainment.
