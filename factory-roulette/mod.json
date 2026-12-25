@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Factory roulette",
- "version": "0.8",
+ "version": "0.10.2",
  "requires": {
   "layout": 1,
   "hooks": 1,
@@ -10,7 +10,7 @@
  "parts": [
   {
    "kind": "module",
-   "digest": "1d99946ed56065712c409751653b25f8bb16cdd68f3b9ff11dfb8c6a992b687d",
+   "digest": "9547f49b5d9e578a7b88abdda757f9802a603b9b3d553fba4d65c33d7f65ef31",
    "name": "slots.wasm",
    "fuel_budget": 8000000,
    "imports": [
@@ -23,7 +23,7 @@
   },
   {
    "kind": "lua",
-   "digest": "3e1e53513bac3052567bb02be3425139f2f6ab2ab5845ac1b8f36859fe529a95",
+   "digest": "4ee7e39c855d3f367c7d624df1d60d3b4bcc7d334984e96babbcaae2df28f993",
    "name": "panel.lua",
    "synced": false
   },
@@ -654,6 +654,11 @@
   },
   {
    "kind": "data",
+   "digest": "7771093f1fe8c729707b72955d1404bd16e15b8b677c3101b4ea451c1faab1e6",
+   "path": "objects3d/rlcrate.3do"
+  },
+  {
+   "kind": "data",
    "digest": "a771278117f39d0c5f5c1a2c4557351adc3586a306cfba9d01a28a674d0bcf08",
    "path": "scripts/armaas.cob"
   },
@@ -1274,6 +1279,56 @@
   },
   {
    "kind": "data",
+   "digest": "46c614a5a849ed3612f8a678a0fd6e166f6277c2e1d4cff2fecbf66e9e7521ba",
+   "path": "units/rlbuy12.fbi"
+  },
+  {
+   "kind": "data",
+   "digest": "f1f944a5f1e38f0d224e9dd2e5d81686e9b15de641a8bde073cf345049c4322a",
+   "path": "units/rlbuy13.fbi"
+  },
+  {
+   "kind": "data",
+   "digest": "46705e0686016af714749caa32b13dcd22b772e765454e6806bb254958948ad3",
+   "path": "units/rlbuy14.fbi"
+  },
+  {
+   "kind": "data",
+   "digest": "7f721fa4d4e01145de197c911d97c63e90d27e39bead387c14b854654bffefb4",
+   "path": "units/rlbuy15.fbi"
+  },
+  {
+   "kind": "data",
+   "digest": "1960f7d2c591bf10754aeb069016407a92e97f61e813746676ce055ed55dda5b",
+   "path": "units/rlbuy22.fbi"
+  },
+  {
+   "kind": "data",
+   "digest": "618edef7bb7edf87b3e80bbb8a0c5bb04269d63ba65b020505eff59c32c4662f",
+   "path": "units/rlbuy23.fbi"
+  },
+  {
+   "kind": "data",
+   "digest": "917442920a4e1e19b20bfaa357b29c9594be651a44581ff06ce8aafd6a060b43",
+   "path": "units/rlbuy24.fbi"
+  },
+  {
+   "kind": "data",
+   "digest": "9847119426cf80d50634b43222bb5d1fe270e5e88e3937d3340ed103d66a945c",
+   "path": "units/rlbuy25.fbi"
+  },
+  {
+   "kind": "data",
+   "digest": "16deabfc4cfdf9aa5f2f95a8f70b74af700cc12f9cf7fb3c6b39818efa7f83df",
+   "path": "units/rlroll1.fbi"
+  },
+  {
+   "kind": "data",
+   "digest": "f3fe97d391e40242cb2dd49960441afb17e4269d9e0b28af30af1c93ad97209c",
+   "path": "units/rlroll2.fbi"
+  },
+  {
+   "kind": "data",
    "digest": "4bd723a351d2560d74b7829830e112541257ce4ddde681f63c8c526860ba5606",
    "path": "roulette/armaas.gaf",
    "synced": false
@@ -1652,19 +1707,19 @@
   },
   {
    "kind": "data",
-   "digest": "318306b0d6cafc27bf0f7ac76322177469a7deb437d7637f90733e80b3f32c76",
+   "digest": "a350c0064089ab29a76ac68a44e516d9ce804c598889ee03a541ec171a1e69eb",
    "path": "roulette/buy0.pcx",
    "synced": false
   },
   {
    "kind": "data",
-   "digest": "c2ade11986504095f95f1aadc8c8d17c52bcc413b3b25296ef6d668132819ffc",
+   "digest": "a350c0064089ab29a76ac68a44e516d9ce804c598889ee03a541ec171a1e69eb",
    "path": "roulette/buy1.pcx",
    "synced": false
   },
   {
    "kind": "data",
-   "digest": "eea9bb865717ddd4bbc1c504f36ac3ffd979bacbc3c3e18849e343ee08a1318f",
+   "digest": "45477f16c397e5097da87535e1d2f8549f226f9e059201ec84cbd680d7d384c4",
    "path": "roulette/buy2.pcx",
    "synced": false
   },
@@ -2036,6 +2091,102 @@
   },
   {
    "kind": "data",
+   "digest": "a69f9c8a1247c41f47411630a482b55798785c6d4b5c9d371954841bc811ae49",
+   "path": "roulette/dice0.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "f4605dc6c2183fa49bf358ee65f1db9060263dabcec067654a6f1f08df82d12f",
+   "path": "roulette/dice1.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "566d566f9a0203bd0f7965c1a47e07d7e8ea6e5bfb1741351cf49209d93ab9ed",
+   "path": "roulette/dice10.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "90a1d5e1d51289e5c2230ed7ebb3281eb73b8e6bb10398d9111c548b158bd3c5",
+   "path": "roulette/dice11.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "bfc61a0185b0e4593bda38d0a379ad809840262680c4470a037adb2a4bf7c7f9",
+   "path": "roulette/dice12.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "748af718438590acd3472389286dc7e3a12dc1f46df24f03935f617d4e7a950c",
+   "path": "roulette/dice13.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "d9606dcbdb9d570c1f8f183fdd4f32035d0ff84d5cf10917d629056864050be5",
+   "path": "roulette/dice14.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "3019f29348a24b36cf97d1d786ad6a7e21f320278ad8dea912b8d38755b9b3e0",
+   "path": "roulette/dice15.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "5c0ac87a1b7e643fdb746439dde18773cfe7d035db1f314fdf6337bf14106d6a",
+   "path": "roulette/dice2.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "d65a87cf35a6e1919a4127e81b5231b88af8423e1aab94bd767e6588c9af0df3",
+   "path": "roulette/dice3.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "ab30edf30b78e8c2e189880fc30c1f394bb7d590c1e74d5da4ebba5e3663dba9",
+   "path": "roulette/dice4.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "a861f7e15f63121c334d9cd7c549f733aef7b704d2c6c99120d166f16761dd5d",
+   "path": "roulette/dice5.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "dd8d20d7bffeac413dc9d4e83c8abbd84face8a65acd2541da7782092574c377",
+   "path": "roulette/dice6.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "e198b72b6d43c1f31995e8579a28bdace0a85f989d6f8d17916ca23edb617b05",
+   "path": "roulette/dice7.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "1e463ab7360bdf9dc6bc685547e57e3f993a33d6d8087cd9dacaca675820611b",
+   "path": "roulette/dice8.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
+   "digest": "2c6c7db280be617b73e62109e8dfa68d4188f327b37af270eccba258fd071874",
+   "path": "roulette/dice9.pcx",
+   "synced": false
+  },
+  {
+   "kind": "data",
    "digest": "6bc69147a6a296e0b0d4e916b942628f85ff1c3844d685dc8b4607af6cf7cecd",
    "path": "roulette/door0.pcx",
    "synced": false
@@ -2090,19 +2241,19 @@
   },
   {
    "kind": "data",
-   "digest": "77b2e3c8c7f388560f3fd01736625955b32df1a7ee03acea8a0c1e8085d42212",
+   "digest": "fc5b1c4cc933d2b7a45fdb58c098efb17b5f9335df0afaaddb3cec0860bb6a37",
    "path": "roulette/roll0.pcx",
    "synced": false
   },
   {
    "kind": "data",
-   "digest": "6bdb7cdcf55fd4ab0e844d536444716fa7df9932972c87983e790cb47540b93a",
+   "digest": "f94dbd624c6fa75cc86ade376e723d9d4232823d5c415183cce299ef757afbed",
    "path": "roulette/roll1.pcx",
    "synced": false
   },
   {
    "kind": "data",
-   "digest": "94c0dc1c92ba3d8fd9fbe012fd67685e88a3f4c4c10ea366c0facd16cbf654be",
+   "digest": "6c9f7650e6f38a986e993db9a95e87e2de2d2766a8529aa0d6058678fb0a8130",
    "path": "roulette/roll2.pcx",
    "synced": false
   }
@@ -2162,5 +2313,5 @@
   366,
   416
  ],
- "store": 163840
+ "store": 176128
 }

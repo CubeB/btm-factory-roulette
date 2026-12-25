@@ -28,7 +28,9 @@ local LOOKS_OF = {ARMCK = 2, ARMPW = 3, ARMFLEA = 3, ARMROCK = 3, ARMHAM = 3, AR
 -- clicks. The match half (slots.c) rolls and decides everything; the two share the numbers below and say how they talk.
 -- FACTORIES, LOOKS and LOOKS_OF come from factories.py, which build.sh puts above this.
 local SLOTS, BUILDER_SLOT, TAKE = 5, 6, 32
-local SAY_ROLL, SAY_BUY, SAY_KEEP, SAY_DISCARD, SAY_ASK = 7, 8, 9, 10, 11
+local ROLL_SLOT, BUY_SLOT = 7, 8  -- the crates that a factory builds for a Roll and a Buy
+local SAY_KEEP, SAY_DISCARD, SAY_ASK, SAY_DOORS = 9, 10, 11, 12
+local SCRAP_OFF = 30  -- the percent that Scrap costs less
 local MARK_X, MARK_Z = 64, 31000
 local WORDS, WORD_MARK = 1 + SLOTS + 2, 7
 local SLOT_METAL, ROLL_METAL, ENERGY_FOR_METAL = {{0, 150, 200, 275, 350}, {0, 300, 400, 550, 700}}, {100, 250}, 3  -- by the factory's level
@@ -128,8 +130,8 @@ local function write(font, x, y, text, middle)
 end
 
 local images = {}
-local function picture(name)
-  if images[name] == nil then images[name] = Image.pcx("roulette/" .. name .. ".pcx") or false end
+local function picture(name, clear)
+  if images[name] == nil then images[name] = Image.pcx("roulette/" .. name .. ".pcx", clear) or false end
   return images[name] or nil
 end
 local gui = "anims/commongui.gaf"
@@ -164,6 +166,11 @@ local function modsOf(v)
 end
 
 local function defOf(v) return UnitDefs[typeOf(v)] end
+
+local function priceOf(v)
+  local d, part = defOf(v), tierOf(v) == SCRAP and 100 - SCRAP_OFF or 100
+  return ("M:%d E:%d"):format(d.metal * part // 100, d.energy * part // 100)
+end
 
 local function nameOf(v)
   local mods = modsOf(v)
@@ -228,10 +235,10 @@ local function listen(factory, o)
           -- each of the factories says it: words that are older than what is known are left
           if was and (version - was.version) & 0xffff >= 0x8000 then return end
           local function unit(w) return w ~= 0 and w | lab or nil end
-          local s = {bought = h[0] & 7, version = version, slot = {}, rolled = unit(h[SLOTS + 1])}
+          local s = {bought = h[0] & 7, waits = h[0] >> 3 & 15, taken = h[0] >> 7 & 255, version = version, slot = {}, rolled = unit(h[SLOTS + 1])}
           for k = 1, SLOTS do s.slot[k] = unit(h[k]) end
           s.slot[BUILDER_SLOT] = unit(h[SLOTS + 2]) or PLAIN_BUILDER | lab
-          if s.rolled and not (was and was.rolled) then fresh[type] = was and true or nil end
+          if s.rolled and was and (not was.rolled or was.taken ~= s.taken) then fresh[type] = true end
           state[type] = s
         end
       end
@@ -276,6 +283,20 @@ local function queued(factory)
   for _, slot in ipairs(lines[factory] or {}) do n[slot] = (n[slot] or 0) + 1 end
   return n
 end
+
+-- How many of a slot are queued in all of the player's factories of a type.
+local function queuedIn(type, slot)
+  local n = 0
+  for id, list in pairs(lines) do
+    if kinds[id] == type then
+      for _, at in ipairs(list) do if at == slot then n = n + 1 end end
+    end
+  end
+  return n
+end
+
+-- Places or discards what was rolled. It says which roll it means, as another may be behind it.
+local function settle(factory, what, k) say(factory, what, k | (holds(factory).taken & 7) << 3) end
 
 -- The factory whose squares show, or nil.
 local function lab()
@@ -377,15 +398,22 @@ local function bottom(screenH, thirds)
 end
 
 local function aboutUnit(v)
-  local l, d = linesOf(v), defOf(v)
+  local l = linesOf(v)
   local _, _, name = nameOf(v)
-  return {{name, ("M:%d E:%d"):format(d.metal, d.energy)}, {l[1], l[2]}, {l[3], TIERS[tierOf(v)].name}}
+  return {{name, priceOf(v)}, {l[1], l[2]}, {l[3], TIERS[tierOf(v)].name}}
 end
 
 local function cost(metal) return ("M:%d E:%d"):format(metal, metal * ENERGY_FOR_METAL) end
 
-local function drawSlots(factory, s, purse)
-  local n = queued(factory)
+local ROLL_Y, DICE, DICE_MS = 445, 16, 60
+
+local function drawSlots(factory, s)
+  -- A Buy or a Roll that can't be paid for at once is queued as a unit is, and a right click takes it out again. There is one at a time.
+  local n, type = queued(factory), kinds[factory]
+  local level, buys = LABS[type].level, queuedIn(type, BUY_SLOT)
+  local rolls = queuedIn(type, ROLL_SLOT)
+  local free = buys + rolls + s.waits == 0 and not s.rolled
+  local function click(slot) return function(right, shift) say(factory, slot, (right and TAKE or 0) | (shift and 5 or 1)) end end
   for k = 1, BUILDER_SLOT do
     local at = k % BUILDER_SLOT
     local x, y = GRID_X + at % 2 * CELL, GRID_Y + at // 2 * CELL
@@ -396,29 +424,38 @@ local function drawSlots(factory, s, purse)
       local word = nameOf(v)
       if word ~= "" then write(LABEL, x + 32, y + 50, word, true) end
       if n[k] then write(TITLE, x + 5, y + 4, "+" .. n[k]) end
-    else
+      place(x, y, CELL, CELL, click(k), aboutUnit(v))
+    elseif k <= s.bought then
       Draw.image(blank, x, y)
-      if k <= s.bought then write(LABEL, x + 32, y + 27, "Open", true) end
+      write(LABEL, x + 32, y + 27, "Open", true)
+      place(x, y, CELL, CELL, nil, {{"Open slot", "Roll to fill it"}, {}, {}})
+    else
+      -- one that isn't bought. They are bought in their order, so only the next one takes a click
+      local queued = k <= s.bought + buys
+      local coming = k == s.bought + buys + 1
+      local able = coming and free
+      local down = able and held == x << 16 | y
+      Draw.image(blank, x, y)
+      Draw.image(picture("buy" .. (able and (down and 1 or 0) or 2), 0), x + (down and 21 or 20), y + (down and 14 or 13))
+      write(LABEL, x + 32, y + 45, queued and "Queued" or ("M:%d"):format(SLOT_METAL[level][k]), true)
+      place(x, y, CELL, CELL, (queued or coming) and click(BUY_SLOT) or nil, {queued and {"Slot " .. k .. " is queued", "Right click to take it out"} or not free and {"Slot " .. k, "One roll at a time"}
+        or not coming and {("Slot %d  %s"):format(k, cost(SLOT_METAL[level][k])), "Buy the one before it first"}
+        or {("Slot %d  %s"):format(k, cost(SLOT_METAL[level][k])), "Comes with a roll"}, {}, {}})
     end
-    place(x, y, CELL, CELL, function(right, shift)
-      if v then say(factory, k, (right and TAKE or 0) | (shift and 5 or 1)) end
-    end, v and aboutUnit(v) or k <= s.bought and {{"Open slot", "Roll to fill it"}, {}, {}} or {{("Slot %d"):format(k), "Buy it to roll for a unit"}, {}, {}})
   end
   -- the page arrows would change what is under the slots
   place(0, 350, 128, 17)
 
-  local open = false
-  for k = 1, s.bought do open = open or not s.slot[k] end
-  local function order(name, x, metal, what, about)
-    local can = metal and not s.rolled and purse.metal >= metal and purse.energy >= metal * ENERGY_FOR_METAL
-    local down = can and held == x << 16 | 445
-    Draw.image(picture(name .. (can and (down and 1 or 0) or 2)), x, 445)
-    place(x, 445, 54, 30, can and function() say(factory, what, 1) end or nil, about)
-  end
-  local level = LABS[kinds[factory]].level
-  local next, roll = SLOT_METAL[level][s.bought + 1], ROLL_METAL[level]
-  order("buy", 5, next, SAY_BUY, next and {{("Slot %d  %s"):format(s.bought + 1, cost(next)), "Comes with a roll"}, {}, {}} or {{"All slots bought"}, {}, {}})
-  order("roll", 64, roll, SAY_ROLL, {{"Roll  " .. cost(roll), open and "Fills an open slot" or "Swaps a unit"}, {}, {}})
+  -- Roll has the row of Attack and D-Gun, which no factory can use. Its dice turns while a roll is built.
+  local x, y = 5, ROLL_Y
+  local down = free and held == x << 16 | y
+  Draw.image(picture("roll" .. (free and (down and 1 or 0) or 2)), x, y)
+  local turning = (lines[factory] or {})[1] == ROLL_SLOT
+  local die = ("dice%d"):format(turning and Client.time() // DICE_MS % DICE or 0)
+  Draw.image(picture(die, 0), x + (down and 86 or 85), y + (down and 3 or 2))
+  write(LABEL, x + 65, y + 16, ("M:%d"):format(ROLL_METAL[level]), true)
+  if n[ROLL_SLOT] then write(TITLE, x + 65, y + 2, "+" .. n[ROLL_SLOT], true) end
+  place(x, y, 112, 30, click(ROLL_SLOT), {{"Roll  " .. cost(ROLL_METAL[level]), rolls > 0 and "Right click to take it out" or not free and "One roll at a time" or "A random unit for a slot"}, {}, {}})
 end
 
 -- The window for what was rolled, in the middle of the view: the unit, and the factory's slots to put it in with one click. While it is
@@ -444,9 +481,13 @@ local function follow_window(factory)
   end
   if not open and factory and holds(factory) and holds(factory).rolled then
     open, letGo = factory, false
-    -- only a new roll is behind doors, not one that was put away and is looked at again
-    if fresh[kinds[factory]] then opened, fresh[kinds[factory]] = Client.time(), nil else opened = nil end
+    opened = nil
     UI.select({})
+  end
+  -- only a new roll is behind doors, not one that was put away and is looked at again
+  if open and fresh[kinds[open]] then
+    opened, fresh[kinds[open]] = Client.time(), nil
+    say(open, SAY_DOORS, 1)
   end
 end
 
@@ -476,9 +517,8 @@ local function drawWindow(ui)
     write(TITLE, tx, py, name)
     Draw.text(tx, py + 19, tierOf(v) == LEGENDARY and tier.name .. ", ranks up fast" or tier.name, tier.color)
     for i, l in ipairs(linesOf(v)) do Draw.text(tx, py + 26 + 14 * i, l.text, l.color) end
-    local d = defOf(v)
-    Draw.text(tx, py + 90, ("M:%d E:%d to build"):format(d.metal, d.energy), GREY)
-    steel(tx, py + PICTURE - 20, "Discard", function() say(factory, SAY_DISCARD, 1) end)
+    Draw.text(tx, py + 90, priceOf(v) .. " to build", tierOf(v) == SCRAP and GOOD or GREY)
+    steel(tx, py + PICTURE - 20, "Discard", function() settle(factory, SAY_DISCARD, 1) end)
   end
 
   local sy, builder = py + PICTURE + 34, v & 15 == BUILDER
@@ -498,7 +538,7 @@ local function drawWindow(ui)
       local at = {x = ui.screenX or ui.pointerX, y = ui.screenY or ui.pointerY}
       if at.x >= cx and at.y >= sy and at.x < cx + CELL and at.y < sy + CELL then edge(cx, sy, CELL, CELL, WHITE, WHITE) end
       if not there then edge(cx, sy, CELL, CELL, GREY) end
-      place(cx, sy, CELL, CELL, function() say(factory, SAY_KEEP, builder and 1 or k) end,
+      place(cx, sy, CELL, CELL, function() settle(factory, SAY_KEEP, builder and 1 or k) end,
         there and {{"Replace " .. select(3, nameOf(there)), "with " .. name}, {linesOf(there)[1], linesOf(there)[2]}, {linesOf(there)[3], TIERS[tierOf(there)].name}} or {{"Open slot", "Put " .. name .. " here"}, {}, {}})
     end
   end
@@ -574,11 +614,16 @@ Client.on("drawground", function()
   end
 end)
 
--- Over the units, at the corner of the ground each stands on.
+-- Over the units, at the corner of the ground each stands on. A factory says when a roll is done and waits to be looked at.
 Client.on("draw", function()
   local u = View.units({"id", "type", "x", "y", "z", "kills", "building"})
   watch_builders(u)
   for i = 1, u.n do
+    local s = holds(u.id[i])
+    if s and s.rolled and not (open and kinds[open] == kinds[u.id[i]]) then
+      local x, y = UI.toScreen(u.x[i], u.y[i], u.z[i])
+      if x then write(TITLE, math.floor(x), math.floor(y) - 6, "Roll ready", true) end
+    end
     local rank = u.building[i] and 0 or rankOf(u.id[i], u.kills[i])
     if rank > 0 then
       local x, y = UI.toScreen(u.x[i], u.y[i], u.z[i])
@@ -617,17 +662,20 @@ Client.on("drawscreen", function()
   local s = factory and holds(factory)
   follow_window(factory)
   if s then
-    local p, purse = View.players({"index", "metal", "energy"}), {metal = 0, energy = 0}
-    for i = 1, p.n do
-      if p.index[i] == View.player() then purse = {metal = p.metal[i], energy = p.energy[i]} end
-    end
-    drawSlots(factory, s, purse)
+    drawSlots(factory, s)
   end
   if open then drawWindow(ui) end
   if s or open then
     local at = over(px, py)
     if at then
-      if at.about then bottom(ui.screenH, at.about) named = true end
+      if at.about then
+        bottom(ui.screenH, at.about)
+        named = true
+      elseif before and px >= 128 then
+        bottom(ui.screenH, {{}, {}, {}})
+      else
+        named = before
+      end
       return
     end
   end
@@ -651,5 +699,8 @@ Client.on("drawscreen", function()
   elseif before and not ui.hover and px >= 128 then
     -- the unit walked away from under the pointer: the game wiped its own words before ours were drawn a last time
     bottom(ui.screenH, {{}, {}, {}})
+  elseif before then
+    -- over the panel or a unit, where the game may have words of its own: ours are wiped once the pointer leaves it
+    named = true
   end
 end)

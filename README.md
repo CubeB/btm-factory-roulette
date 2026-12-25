@@ -4,9 +4,11 @@ A mod for Total Annihilation, played with [btm](https://github.com/ozgb/btm) 0.2
 of units: you roll for them.
 
 - Each type of factory starts with its construction unit and one plain unit. All of your factories of that type share their slots.
-- **Buy** opens a slot and rolls a unit for it. **Roll** swaps one. Both cost metal and energy.
+- **+** buys the next slot and rolls a unit for it. **Roll**, with the dice, rolls another one. Place it in a slot or discard it: there is
+  one roll at a time.
+- Both cost metal and energy. If you have enough, you get the roll at once. If not, it joins the factory's queue and is nanolathed.
 - A rolled unit is Scrap, Standard, Refined, Advanced, Prototype or Legendary. Its modifiers (damage, armour, fire rate, speed,
-  self-repair, build speed) show in its name and on its model.
+  self-repair, build speed) show in its name and on its model. Scrap costs 30% less to build, and the better ones cost no more.
 - One Roll in ten is a better construction unit.
 - Units earn ranks at 3, 8 and 15 kills. A Legendary's kills count twice.
 
