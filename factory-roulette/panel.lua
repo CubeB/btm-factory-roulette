@@ -30,14 +30,14 @@ local LOOKS_OF = {ARMCK = 2, ARMPW = 3, ARMFLEA = 3, ARMROCK = 3, ARMHAM = 3, AR
 local SLOTS, BUILDER_SLOT, TAKE = 5, 6, 32
 local ROLL_SLOT, BUY_SLOT = 7, 8  -- the crates that a factory builds for a Roll and a Buy
 local SAY_KEEP, SAY_DISCARD, SAY_ASK, SAY_DOORS = 9, 10, 11, 12
-local SCRAP_OFF = 30  -- the percent that Scrap costs less
+local SCRAP_OFF = 70  -- the percent that Scrap costs less
 local MARK_X, MARK_Z = 64, 31000
 local WORDS, WORD_MARK = 1 + SLOTS + 2, 7
 local SLOT_METAL, ROLL_METAL, ENERGY_FOR_METAL = {{0, 150, 200, 275, 350}, {0, 300, 400, 550, 700}}, {100, 250}, 3  -- by the factory's level
 local SCRAP, STANDARD, LEGENDARY = 0, 1, 5
 local DAMAGE, ARMOUR, RATE, SPEED, REPAIR, BUILDING = 1, 2, 3, 4, 5, 6
 local BUILDER, PLAIN_BUILDER = 15, 1 << 4 | 15
-local LOW, HIGH = {[0] = 12, 0, 8, 15, 28, 45}, {[0] = 28, 0, 20, 32, 50, 80}
+local LOW, HIGH = {[0] = 20, 0, 8, 15, 28, 45}, {[0] = 40, 0, 20, 32, 50, 80}
 
 local BUILDING_BUILD, WAIT = 12, 66
 local LEFT, RIGHT = 1, 2

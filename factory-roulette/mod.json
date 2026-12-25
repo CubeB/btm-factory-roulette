@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Factory roulette",
- "version": "0.10.2",
+ "version": "0.11.0",
  "requires": {
   "layout": 1,
   "hooks": 1,
@@ -10,7 +10,7 @@
  "parts": [
   {
    "kind": "module",
-   "digest": "9547f49b5d9e578a7b88abdda757f9802a603b9b3d553fba4d65c33d7f65ef31",
+   "digest": "73a285e440d41074918418540f10ca7e43b9686546a935f8c02325825dc76743",
    "name": "slots.wasm",
    "fuel_budget": 8000000,
    "imports": [
@@ -23,7 +23,7 @@
   },
   {
    "kind": "lua",
-   "digest": "4ee7e39c855d3f367c7d624df1d60d3b4bcc7d334984e96babbcaae2df28f993",
+   "digest": "95f252a0adb8ee739dc9c2bef125d8e7183d6063438a01c994e0f38970e422f0",
    "name": "panel.lua",
    "synced": false
   },
@@ -659,622 +659,622 @@
   },
   {
    "kind": "data",
-   "digest": "a771278117f39d0c5f5c1a2c4557351adc3586a306cfba9d01a28a674d0bcf08",
+   "digest": "62b1ff41987824d6607b8e47fdc78fd18159307357d09c0d2e155f5308a63377",
    "path": "scripts/armaas.cob"
   },
   {
    "kind": "data",
-   "digest": "e6e604c63aab8ad6008084c4c3130ea7892903015c509b4ccccd0d60d77a3e45",
+   "digest": "59daa762f72369ca8674c342f55f60290d32ae6e5458d433e5637b11b7e27105",
    "path": "scripts/armaca.cob"
   },
   {
    "kind": "data",
-   "digest": "defad1caf1c37f636c353c5cd7d75553da91cceba849cf873825c5e5a91ba782",
+   "digest": "66fd8391964b99d3f74236505eaf89fa9299e7b67195cd14f285b59e5536920c",
    "path": "scripts/armack.cob"
   },
   {
    "kind": "data",
-   "digest": "12b003202cd856dfdd6a9e48962e4ace7ec7fbb7ba115afc26108ddfa74a457c",
+   "digest": "2ddfe5572e4ac6eb0df2efa70995aa0f2301521d65e61d1d1839805a744100ed",
    "path": "scripts/armacsub.cob"
   },
   {
    "kind": "data",
-   "digest": "ed0fc01e7861acb8ce80577ec7e6e0e0405a90fad875a5c5971006b29082b898",
+   "digest": "70a6975f26d590d2696d703491b3b08f90b13bd0fd41090115dc899af1aba790",
    "path": "scripts/armacv.cob"
   },
   {
    "kind": "data",
-   "digest": "0676ce5374467285376d1937571170a52b1a132008bc8e72bc284038a456db74",
+   "digest": "9bcd9d36b0432c10637af915b00c9104bbb28f1a4de9dde2200c3abb9cba5b1d",
    "path": "scripts/armamph.cob"
   },
   {
    "kind": "data",
-   "digest": "2d645ae345e0aec19d7630bb89b6c3b4f6ec5502e49b869e52f4990d1fd2478a",
+   "digest": "58d56f61f68c661ffed26ae77beec2fb23d3f14798a93df36485d4e72bd54e98",
    "path": "scripts/armaser.cob"
   },
   {
    "kind": "data",
-   "digest": "e405271ce79f2c9754a675d6e300c50f2b41c58f04cdab9bdf924ec0ac74fbbb",
+   "digest": "91ead61a3280849b769ff8c94404cdab179046322a2b5fef70654e098df839f3",
    "path": "scripts/armatlas.cob"
   },
   {
    "kind": "data",
-   "digest": "edd775d0836a7cb88d42f76495e1d000c68a6865975fa4892ee1993a34dae4be",
+   "digest": "3b91073606a551d31c8e3b1c6f43700fdc3ae20bcfa1f7ade1267ff75cf37efd",
    "path": "scripts/armawac.cob"
   },
   {
    "kind": "data",
-   "digest": "ff280592a87d28ed8b682bd529677bf753626518199c94ed45a1fb82baece041",
+   "digest": "b45ddb882341220c7ea44789f948cec803790ccec383d4965b76c3c67adbb04f",
    "path": "scripts/armbats.cob"
   },
   {
    "kind": "data",
-   "digest": "e8903c110c911190b268b9d8320cf59976d27f390010dce1c7ef7a5980f1dd8b",
+   "digest": "724aaf3911507015d7e936f196df105d957df8ba82bb3d1763c1c03acbe60f8f",
    "path": "scripts/armbrawl.cob"
   },
   {
    "kind": "data",
-   "digest": "ac9336179183cf3bd07c7a6db36ebc7cd544f6cd8d9d8c904132682c2fe8dc85",
+   "digest": "c23df31822fc6c263b96a9232b9547639c5eecd83c9f77f07ed05436918cc882",
    "path": "scripts/armbull.cob"
   },
   {
    "kind": "data",
-   "digest": "7ca7d049c77a417e14f60ed9c1a805bf69c39027db6c9c52ad12cf7051e898d7",
+   "digest": "18d908591a35a359fe894c6a1487278c4bb3dd3dee671acaa0f79ae20bf66fcf",
    "path": "scripts/armca.cob"
   },
   {
    "kind": "data",
-   "digest": "240803d1c6e5f10383221621ee37c521fbbe5964dba0f0127276c7cb55712455",
+   "digest": "404c5d9aa5cfb04a8a80d53b98c3a8614111011191f11f6ec2acc85fad235745",
    "path": "scripts/armcarry.cob"
   },
   {
    "kind": "data",
-   "digest": "def303dd9cc1ef2d1676c6dfa03f8bf1a61df47d44d8a5958be10d9d6e792b32",
+   "digest": "713e33da6d7022b832648ba4a7664d52c671503ffefede0e926db2152e7dbd68",
    "path": "scripts/armck.cob"
   },
   {
    "kind": "data",
-   "digest": "1d3f9178b0a217d66a7790567e52d9b282088c1787d1646078f9266c82e9cc9d",
+   "digest": "8000f67c6639f01dc1b8c71897cb27ea4b34e80922ef1ab0ff39fa3aab77dfef",
    "path": "scripts/armcroc.cob"
   },
   {
    "kind": "data",
-   "digest": "0bf43d845e079405bbbc26491b23cab51605dea9d7a7f96295533580aa3b01d6",
+   "digest": "e13a7f2f63103505fae7a1ef41766d7e432a301e7749b4d853234e5ff4643ceb",
    "path": "scripts/armcrus.cob"
   },
   {
    "kind": "data",
-   "digest": "4a430aef9762c68132bb83b93a22169d511f7ab56e19e63d8ab120bc7fa9ebfd",
+   "digest": "4a660d97a2082f3582759b5d3ded56a70955133fc38b934c7bdd8c22ef5392e8",
    "path": "scripts/armcs.cob"
   },
   {
    "kind": "data",
-   "digest": "b765060a2012bdd855e12126246b109451624dd0b1730ea2172f4dc34e7f1c17",
+   "digest": "c2da37b3bd23616c30639b9b23d559d04b546e50ff28322de5c5c41e413293cc",
    "path": "scripts/armcv.cob"
   },
   {
    "kind": "data",
-   "digest": "321f996b8a6d3adb443f31bb3a29687f328481f049ee823c577352f09348a6b4",
+   "digest": "52c1a8bb67b88574a042784277d3f1d77ec1bd441c2ef300a2df003dd53558f3",
    "path": "scripts/armdecom.cob"
   },
   {
    "kind": "data",
-   "digest": "3233467972b974abb544819b94aea0fa4d902d11bdab2495212f9e1d288edb54",
+   "digest": "349a3ce8e59753903f5b76e68e2b5842ac3e381eab98174f4bfea16a31c9fdad",
    "path": "scripts/armfark.cob"
   },
   {
    "kind": "data",
-   "digest": "facd1fe550b49a46170ae46e2f0d68a59f8e5b686ed75370c4b61591d074c440",
+   "digest": "d6f0f9239e5fd246cec90d226252c87af6203126412d39e0106bb38d1f96883f",
    "path": "scripts/armfast.cob"
   },
   {
    "kind": "data",
-   "digest": "fbd5d42ad86a246f454d097f8dad5b5de065e1267f126c9b9bcf61ae1d4a7376",
+   "digest": "79dab75297d165d8050671814921174f22cc7e04edd73f14c24f2f51a04dfc04",
    "path": "scripts/armfav.cob"
   },
   {
    "kind": "data",
-   "digest": "57f517b83e3f9d8e37b0415edd2ef9c96db3a49843ae025f0811749f48a82f83",
+   "digest": "eee5e721f371e51f4f51edd59d8d939befad3d54f14f7a6cb95829d12ef66d99",
    "path": "scripts/armfido.cob"
   },
   {
    "kind": "data",
-   "digest": "27d5aeb438d9dd9c0206a3a7913b86265102f7dbc35444bac7ff6494ff97760b",
+   "digest": "0c2f613eede33f47303676a54e5830b81412cccba86930f6d229cacd029f369e",
    "path": "scripts/armfig.cob"
   },
   {
    "kind": "data",
-   "digest": "7b882ba5413c9ae90c05402d36c729dc3c8e8be2fa76711e64b12a63671b23d0",
+   "digest": "c40f2add2e4129eaa470e9c0166300ef9664b90eef1bd67faeb24e2185881083",
    "path": "scripts/armflash.cob"
   },
   {
    "kind": "data",
-   "digest": "548b6e1973ff2e71d11144580956135ddd74fd29898be00e148956883f6f0d4d",
+   "digest": "28d9bd5db87500f9bb1176b51454dfa8f0c71bb794d3d031ad4173df75cd7178",
    "path": "scripts/armflea.cob"
   },
   {
    "kind": "data",
-   "digest": "631839e90e142a3bbef765b08b873fdd2f66427d9fc354c95e02a13eeab2b162",
+   "digest": "b76adb9684bec418a4ee488a844a3c706d7d519939c4141e43381caa96fc6066",
    "path": "scripts/armham.cob"
   },
   {
    "kind": "data",
-   "digest": "eea0d5a47137c108d69702e8a0501535dc293ea0ecdf7e23011fbcdc1bc96b61",
+   "digest": "05690c3abb881e4987c0670ce4452d32401f3c543bd45f544731ea5b4dd84d48",
    "path": "scripts/armhawk.cob"
   },
   {
    "kind": "data",
-   "digest": "639d7919f3c8ccb24594d9480dde5a1226052ca04c8875180d26e2bca49bb38a",
+   "digest": "217adb792bc8241ce135bef66713356f62ca8ed189721fad0681cf216ae41ff0",
    "path": "scripts/armjam.cob"
   },
   {
    "kind": "data",
-   "digest": "3c133a6a649c489c7098a89b844d2d892c9482343275d72ca75c6702da4470eb",
+   "digest": "cf59a363f3408340766e4564391f7f7c6e4053f1c769434883e9b5901a7ce28a",
    "path": "scripts/armjeth.cob"
   },
   {
    "kind": "data",
-   "digest": "d7d27a14f5723f959436880fb56ef2bf8f018d80ab6cb534309bdae96d4a8526",
+   "digest": "87c1550ff815c25daf7533de9e44dfc8563d97a2a7fee98450ea7ba404546ba1",
    "path": "scripts/armlance.cob"
   },
   {
    "kind": "data",
-   "digest": "7acf5a317107e607bab12c5f14a54fe9955db33a6a857c6925fbf66c84810b84",
+   "digest": "74a9735b33ccac593856d31973c21cc16783f41ef5efda7cefaacb3021525614",
    "path": "scripts/armlatnk.cob"
   },
   {
    "kind": "data",
-   "digest": "a43c84aa45e99372892759afe32dc6f063bbc4fe920748fc92d00876e2024619",
+   "digest": "d8deba6ee09fe11f02022e56d13927c7990e09d7ddc88bcff3175cddde4ea5a1",
    "path": "scripts/armmanni.cob"
   },
   {
    "kind": "data",
-   "digest": "0fb4b7972fabaf17fa3275b4bce7b0a24555d09a2f4ee98e9f1791571862d97d",
+   "digest": "be628e8a92f588691de5f2199f12507d3d800ac36db2a9e475f0667471c1f160",
    "path": "scripts/armmark.cob"
   },
   {
    "kind": "data",
-   "digest": "b2801623171503267820dbd7dc613e42215a3609417f5c7e31647d2d03b7e415",
+   "digest": "aa4e0523a41567b8272b63f6bc70ff5d5ff383acadb526b33b5965412d69d51f",
    "path": "scripts/armmart.cob"
   },
   {
    "kind": "data",
-   "digest": "9c70769de5d160fc6a1bfe0d3c72fc7b1cc65aa35e0ae52a6e1ac25a41cfe9bf",
+   "digest": "5bd16995455ee9acd033166c807a8666306cc9b97126293cfa0bedc3bdea9fc7",
    "path": "scripts/armmav.cob"
   },
   {
    "kind": "data",
-   "digest": "9367077ee70cdc6d8c587d70c7adda3a2c33cc09610ab92d6e880d6e4256ae55",
+   "digest": "a70867c7a8c86e3a4dcad1e727a8d7837822f9d11b68cb83d7afa774f59ca53d",
    "path": "scripts/armmerl.cob"
   },
   {
    "kind": "data",
-   "digest": "2f81814566f45bf83e3da7c55b4407e52026f6157e091ea5034e52eda22a68c5",
+   "digest": "da99a69117504685d8b3a722cbea45708c7e0d59c7c09af1826122df174a56ec",
    "path": "scripts/armmlv.cob"
   },
   {
    "kind": "data",
-   "digest": "dea0a354a9596a9fe8565393036c418920718e7b275896417819ac7eaad52a3e",
+   "digest": "b184617e09320799e54f4aa4f812b025689a92820345e0bf46267ec833fd7e59",
    "path": "scripts/armmship.cob"
   },
   {
    "kind": "data",
-   "digest": "159137aa09f98c39f3e0963dc9e6c02528e98bcbd9de066ca4bcd76b884924d5",
+   "digest": "126ff5fe03237187a84cf122b5ae5e607ba1e7aac85eac430dda8efaad939c6b",
    "path": "scripts/armpeep.cob"
   },
   {
    "kind": "data",
-   "digest": "ad4328a92acb912ccef711d5d9ea9804848f50c3aa85c34dfd6863d407c2e022",
+   "digest": "3902e623329b5a34ef34c8bf001f5a25c4da235082e17227deba7c13015b70a3",
    "path": "scripts/armpnix.cob"
   },
   {
    "kind": "data",
-   "digest": "b0fad645564c85794b394d41705c736f01931fb74c22c23600843a99844aee1e",
+   "digest": "17c682352b541757765568f297c8755f72095c52503260c0f74e527bdcc243f8",
    "path": "scripts/armpt.cob"
   },
   {
    "kind": "data",
-   "digest": "c7eb5ca0a29481b5e2e70526b0e600dcad559c4acb1ed5a3a03bd16d5ad31672",
+   "digest": "a7997c47c7d9bc2a8a7ac3934a7f6ec6bbd30a39b8e2258608973b4b4226f73c",
    "path": "scripts/armpw.cob"
   },
   {
    "kind": "data",
-   "digest": "9c73cca8664821cdeea8835a137c8ecfa554e12c600b630a895eb5040a4f8180",
+   "digest": "283a7bf2a4bb722e8499e7dd5a0ca47bf093ef473c88c88702bf2fed29c624ea",
    "path": "scripts/armrock.cob"
   },
   {
    "kind": "data",
-   "digest": "1f6058f85ea19c498be824872f19f079a80bda41ae5c40a5fd57a6033f88bf91",
+   "digest": "9a7753d147b21a7ac270f7a2d543b8a648f709c97e5136ca2542c1cb7a4068f7",
    "path": "scripts/armroy.cob"
   },
   {
    "kind": "data",
-   "digest": "79dcf167f7d3e8b9c34f0a6e8eab0c711fc9dde394ac0f78b1e0eddea1fa738a",
+   "digest": "9c226f64f5837e22a877f243aa367df40d665742f99a9d1bea184b2df22389f0",
    "path": "scripts/armsam.cob"
   },
   {
    "kind": "data",
-   "digest": "af5e2c844a331ffcc0fbfdc8607f8a025445e02426c98f84a7d034aacfb11f96",
+   "digest": "31217f8b4e633e73e93cb456564c7e4c58b5c3f8fb448a604bd6982ef62906fb",
    "path": "scripts/armscab.cob"
   },
   {
    "kind": "data",
-   "digest": "b04c5f0adfcf0b38c827212f27810ba96b927f4b21fc17fa92f85269be55902e",
+   "digest": "3a42da986d78f698882db4970b3ea7ae638d401c92b0f92d95d4a7f42ce75b1f",
    "path": "scripts/armscram.cob"
   },
   {
    "kind": "data",
-   "digest": "38bcfdce8fc1359598ca19273401fa38d2f2b58387787f6a1746ac620d0500eb",
+   "digest": "6a048d615372c2db69aa66f46eeec28f14ecc9063b8c3874541da84e192508df",
    "path": "scripts/armseer.cob"
   },
   {
    "kind": "data",
-   "digest": "ae0a47370ec3ab681872ac3195a191b8667e49f13b76a24b81588a679b21ddb8",
+   "digest": "5ee636e8a8437c647031771d9e44357e29fa3d91ebf8873d7bb1254c27314d24",
    "path": "scripts/armsjam.cob"
   },
   {
    "kind": "data",
-   "digest": "e575852258ec96dc98068c20b2320dd3f831227c9dba930606acf5382b07f270",
+   "digest": "3d4bb1ecc9ae2073627713f86b517fbd4ea07dca8425d99d65acdafb9778b818",
    "path": "scripts/armsnipe.cob"
   },
   {
    "kind": "data",
-   "digest": "17a66238cef2ce75e0848f6e1c5378fc3d046210b7bbc5addc19a781623752cd",
+   "digest": "f58631a447d0c0b49d80552c1cd09f8b937f37fdc527c79bcfc488827feed111",
    "path": "scripts/armspid.cob"
   },
   {
    "kind": "data",
-   "digest": "9c349a395daa67db753cfbf201b39a53a7535568ad91f3d888694657d8a081b6",
+   "digest": "e44d613e38dd8c68e874f9036dbc416f4c5fdb1e2683679d2a75054b79ad83cf",
    "path": "scripts/armspy.cob"
   },
   {
    "kind": "data",
-   "digest": "cf777507291ae57c22f811203025b1d4698e3cc84b54c5863356e1766c6ffa33",
+   "digest": "9c1f1a9bacf38d55bc406ed38e5e7878be5ce235610bc3b60b523198cc1b5a48",
    "path": "scripts/armstump.cob"
   },
   {
    "kind": "data",
-   "digest": "63fa58f0dda8ae5e861fd0bf0dba4ed70b7c8f1426c40a6c31c10c1ce112d51f",
+   "digest": "e8fe2cb145e350ed4aaaeb27ec4f44bcbf2967a168027a346797bd3249105245",
    "path": "scripts/armsub.cob"
   },
   {
    "kind": "data",
-   "digest": "486854a058365f1e2af4da1f60584a03411cbbf6ed3cc75ec9375e44666403d7",
+   "digest": "7b4c7dfbcc95f984a608c0af8bb7e07ef7839dcb2b707f841f56e1c4a2353677",
    "path": "scripts/armsubk.cob"
   },
   {
    "kind": "data",
-   "digest": "233556febfa6eac79ef18eac8ea2328c0d9b8b20ad6548b872baa8c8ecd09533",
+   "digest": "19ed749e8893eccc4f9e269ff8005dfe98ab5ba32d99af9ccf6b55a89097d83d",
    "path": "scripts/armthund.cob"
   },
   {
    "kind": "data",
-   "digest": "61821ced729e04a3d88a65e44de9be2ec432e0b5c33062ac40bf030ae047f826",
+   "digest": "9864b420ec8fc04cb7a106f516fb4620d45110cf3eca01e3dc77e9e0dbfb1d03",
    "path": "scripts/armtship.cob"
   },
   {
    "kind": "data",
-   "digest": "05394777debd7f0ffe11e62ef54902f632f5021e7840bada78d4f39edf488868",
+   "digest": "66b40ed75571333c40a21f8b494c0f8a1553ee731e08bd239b2f1cbb5ee3c075",
    "path": "scripts/armvader.cob"
   },
   {
    "kind": "data",
-   "digest": "ad97d2b3cc21f437d8a794f510e40b3bab3331c06c4b4bdac6b8272031e90d2f",
+   "digest": "3679ad2ba2ee1011f876213d465efffca7235682298a5f05b030b3168d4c1080",
    "path": "scripts/armwar.cob"
   },
   {
    "kind": "data",
-   "digest": "a6d6da68d5c681aed7ad48321f1dc344f21f8f7ac5285c8fe1ed4714b447702b",
+   "digest": "a3b5df24d86bd82d506dfbb2b7d5b474f33f701d66f62532e4257eafbbf227a0",
    "path": "scripts/armyork.cob"
   },
   {
    "kind": "data",
-   "digest": "97e86deb2d816e5f04b3443b5f841244969ac77298d347445bd31f56584b0e5f",
+   "digest": "31665ed0155ee03781ec35c82c1287898d523e3a1ec27106d0e828a05ff278b4",
    "path": "scripts/armzeus.cob"
   },
   {
    "kind": "data",
-   "digest": "ffde3110dc0304a38c7a3031a24f83481e6952eab4165684e2f3d9af9869fce4",
+   "digest": "5f67bc08edefd56de0151dc30b88613ec52414058646478b228bf7e422e00ebc",
    "path": "scripts/coraca.cob"
   },
   {
    "kind": "data",
-   "digest": "282422625a57a871b5ed7131c5a2bb00bbf46e1ebcadebdb9d0d60db9de9cc92",
+   "digest": "d3fcd977a50a95efe1749b80cf4bc4f637ab5ebbd0ad58283c964d497b0dfa22",
    "path": "scripts/corack.cob"
   },
   {
    "kind": "data",
-   "digest": "b3eadbfbd38eddb38438dddb51b240fe2e2582598019cfd012c204c0b8d62cc8",
+   "digest": "85e4abf27e7dd9e29c991253fc8a9ed988561f12a974e6d4a8d181553e6c24d2",
    "path": "scripts/coracsub.cob"
   },
   {
    "kind": "data",
-   "digest": "c2639e4f89b140a4f48551722222d3063863e439cefe30132d818ad57daee651",
+   "digest": "28215f8f9bb6ae0080bc364c2aa016c65a6a4ad5187626b6bc8a55c09c115074",
    "path": "scripts/coracv.cob"
   },
   {
    "kind": "data",
-   "digest": "fbb97d97b7fbd294b66d979e0a828d8ce17e37e48388d93e4cc044bef3163ea6",
+   "digest": "76a8bf9422a29b6e0190704c57d3cd9c65180f6d1efd015940192ce5da642324",
    "path": "scripts/corak.cob"
   },
   {
    "kind": "data",
-   "digest": "e483a9a23849e158ab7f8e7e0787d67c589d0890117524812b1f4baea71b58ad",
+   "digest": "20677b65e254844904fc1ca8864b1adf194bef2df5e241335dc40187cb67d4b1",
    "path": "scripts/coramph.cob"
   },
   {
    "kind": "data",
-   "digest": "255f6c243e3b6f5fbf1d1e6ff3d7188cbeb568de93fe396f5a3ab465ee8d4ad7",
+   "digest": "adf0ea396f4300a8649b01f1ec2d9d0ba63928f8dda1b777b7eeae8722adf969",
    "path": "scripts/corape.cob"
   },
   {
    "kind": "data",
-   "digest": "63992a1feceba67d29e4836b1d2665e01c38de4b15edd43634bee88814ecfefa",
+   "digest": "5e0d2d75b3a5f9d1644068eff5396e209a1e0b5cc659a767df2047ca38cc21ab",
    "path": "scripts/corarch.cob"
   },
   {
    "kind": "data",
-   "digest": "1b46d85b9f29348a43aea7eb07c8b690d500ae25cebf037c332e18d3a78c7fe1",
+   "digest": "96d2ccf7faf5e617a4029189cfacb0d57efe6807dbd99152abd8cf716d135da2",
    "path": "scripts/corawac.cob"
   },
   {
    "kind": "data",
-   "digest": "0e98ea92efe8d136bad757f5f185a7c770de0d0eb062c3106d942c30c3bb8863",
+   "digest": "70d72461d0a84db6a8f198af84a22d9740a29b14c21ed949f7d37458ab0f2c73",
    "path": "scripts/corbats.cob"
   },
   {
    "kind": "data",
-   "digest": "6ab3ac7ea0a7f009ac0d4dbfa3077bba790bb89b8ab5e4960b651d85003a68c6",
+   "digest": "12368453a4c0e4cbc3169d9d552ed0a6d067b7cba2dafcc2ddc6193f4fbb6186",
    "path": "scripts/corca.cob"
   },
   {
    "kind": "data",
-   "digest": "64e57d4edf34dcf35e4172c8e7764a5857ff92c8f2bf903a07cf56dd124980ad",
+   "digest": "7cd299dc34822dce781ff30b1f5910e1f9d92b60a0bb062eebc9cd7e8e0a1cd3",
    "path": "scripts/corcan.cob"
   },
   {
    "kind": "data",
-   "digest": "c4047e2f8e7bc369b0e085000037a03d840ef15b1292d8bff1c870fa1f4147e3",
+   "digest": "0389ad7c2d744cf88bee991d723fde4592b9d6ef4643f9f7b98b381498ba6dad",
    "path": "scripts/corcarry.cob"
   },
   {
    "kind": "data",
-   "digest": "3b67323728f4d1c9434c50e1dcb3529a74a1b91f2f51b855f6118d2a15a26514",
+   "digest": "8590cecc511cd581a60be3b1b36833ed4db78b02cdb22d49f08993d5993ba932",
    "path": "scripts/corck.cob"
   },
   {
    "kind": "data",
-   "digest": "b6fbcb5fc34df990841744e88a620c959187d86c2d72c81f3ba149bdb4dde838",
+   "digest": "344cc9acd218e99428ee044d8e346ab87438b1cf3d5d7129ed0fdc66cb1f2afc",
    "path": "scripts/corcrash.cob"
   },
   {
    "kind": "data",
-   "digest": "f83a6a2601af281b13fcb67522a880f590fb92874358cce709a6f790869bf96f",
+   "digest": "f5452e5f9cdd23671b4cc0baaa0549ee147cdbc9863f43165cb843bbc29a2807",
    "path": "scripts/corcrus.cob"
   },
   {
    "kind": "data",
-   "digest": "2689098017e5f2884ec7828ec91acf79a8d87755e0008d7376ddb58caa363c93",
+   "digest": "fc7a6f87ae0d9c4f09db5a98dec185995f4bf6a473a5bf9eed97b728cf17e538",
    "path": "scripts/corcs.cob"
   },
   {
    "kind": "data",
-   "digest": "2ff237f3a256fe23171b2d8e4f94d8b6c0c1f44414a4fc8acd0e42a083ad21ce",
+   "digest": "8b7108362b07d10424d445d4fb8943d712f5eea3c9ba7800823832d5763fea18",
    "path": "scripts/corcv.cob"
   },
   {
    "kind": "data",
-   "digest": "b41feaccd0a8f7f0431d17bea772a28c7cb63d4cc9726c88497bfd78231dabd7",
+   "digest": "10f96ecd9375223dc7eba91dfc0bde68f7fd984bb2e5d206aa101e2179aad9eb",
    "path": "scripts/cordecom.cob"
   },
   {
    "kind": "data",
-   "digest": "9ebded6b884f40bd92c1677b876a9ff55dd69df73f446e33b9eedc52f9c06e72",
+   "digest": "987a0a0109a33ce742e2dd557f1c5ad908b2eab2cf365a4ecf13e137ea711a79",
    "path": "scripts/coreter.cob"
   },
   {
    "kind": "data",
-   "digest": "2e52e3b28e9b4fdb34403895ad36a5cc868634a3f0e2971db5ce747aaffdb854",
+   "digest": "f27c66188b0d729ddaabd9a4577fb6a4ef85452c0c38434872edee45f566ace7",
    "path": "scripts/corfast.cob"
   },
   {
    "kind": "data",
-   "digest": "9de18d567ef06088e5d06cfa7d7473765ffa0ae139f2418296bb09d25317133a",
+   "digest": "383dad5d43b25f48b5ae2b3a0d9f0923d35047db7bac5d74537c5ff575bf73be",
    "path": "scripts/corfav.cob"
   },
   {
    "kind": "data",
-   "digest": "f1fe41a5c2f4f8869b0560949fcbfea2f58883a42f068e6a3e21e021c1176320",
+   "digest": "b73afe2c4ddce64f8156d99402720da974b834d95c8eb73535d28b945d9036ed",
    "path": "scripts/corfink.cob"
   },
   {
    "kind": "data",
-   "digest": "a436d4db4b020861dcb7706c92bdf0d79d1d05f31c8192de9fc70cf564a8efbe",
+   "digest": "724f69e68911efff8e56009cd23f8ecafbdcbc329b20a569d714e1432e4d4997",
    "path": "scripts/corgator.cob"
   },
   {
    "kind": "data",
-   "digest": "3a59f35d97a8d22c5e8c5428c099919bf2c76ba8c0bd6682dbc63b987f01f144",
+   "digest": "6695ffc0de644e9a0a8cf50665525bc19fa4c17bba258476f9283b6c201ed8b0",
    "path": "scripts/corgol.cob"
   },
   {
    "kind": "data",
-   "digest": "0f147bce2622d2c915aca38a28f31ba8c8562e63b2b1c0fa1f437ef76832dd47",
+   "digest": "92a2aab0b6cc8f0398eda0930d83811b2ed45574c3b99815e0e8795f06b76d01",
    "path": "scripts/corhrk.cob"
   },
   {
    "kind": "data",
-   "digest": "8c1090c874c2a03e73df6172ac38a72aff1e90bfc7eb6472b96b1e173e8a565c",
+   "digest": "510647e8a68ff7454827d796065449e339418bd3adf21e2208ce2b7032b82d0d",
    "path": "scripts/corhurc.cob"
   },
   {
    "kind": "data",
-   "digest": "d9594252e269406da77e055bc1d04ca8f9c5d512f7d18e29226fc67ac383c602",
+   "digest": "950253887711ccee549cb2a2419f3861fd844ac4f7b608a7d8d1d5de44b3dd5b",
    "path": "scripts/corlevlr.cob"
   },
   {
    "kind": "data",
-   "digest": "068c218a6bd65a22438a48579e5fc731d7e6e79b5293e5e38d4589b1805dd765",
+   "digest": "24fc6a9c5f7aa7d7bf8e77dbf2bcc95998d9009d57d6b83afe07c814a6192d98",
    "path": "scripts/cormabm.cob"
   },
   {
    "kind": "data",
-   "digest": "afcff962b34025e83f2f95ecbca67660c322875e41751ad876f473efbb148c2d",
+   "digest": "68385bcf51e66155e8a9c9b0fbd7a61bed6a692cd9c3210f1a4d1104ce6c7b20",
    "path": "scripts/cormart.cob"
   },
   {
    "kind": "data",
-   "digest": "56b35ef61519623d39b1b2f54f9e2f0974810f42b7f3b097a2f18758d3c53d8f",
+   "digest": "088ed1bc14a363d91a251496f327ef5f17a37c6ddb1d7e47d3976158f659d6d0",
    "path": "scripts/cormist.cob"
   },
   {
    "kind": "data",
-   "digest": "95c0066de16097d0b51932d57666822d88b9bf91ca43c8f81a784c16b3648651",
+   "digest": "8ea91344b861044c98a12d467e86f4f8df244bef64f34c2b024c4c97a39b1ada",
    "path": "scripts/cormlv.cob"
   },
   {
    "kind": "data",
-   "digest": "60b6cf75e2bdfe2ec075c6afd29f2cfaca17f4624324d0e75829fb2979056214",
+   "digest": "ded5304d4b582cbc92e533e65192f9a587abe5e72a69c3b5e16a22f418e0a56f",
    "path": "scripts/cormort.cob"
   },
   {
    "kind": "data",
-   "digest": "9cfd305fd1fd886a6dc51249982d5861a8acfb2636cc689e4c6dbb8ed0e4efa8",
+   "digest": "d33aa4fac31bde50d5decec507d9b7251a16acfc3d3ec4213f4d43c8c4edff73",
    "path": "scripts/cormship.cob"
   },
   {
    "kind": "data",
-   "digest": "98d9abb87103df9a34e1173cacacddacfe162c8d59c826c955b77a4bf877be05",
+   "digest": "55d56599b5b869714935b301e317056bb9b5ac307158a4ac843f36c4124f8cbf",
    "path": "scripts/cornecro.cob"
   },
   {
    "kind": "data",
-   "digest": "1351a7384bce904f7e3a857a3468166c7f7f89abc05feb1a11e9a73514137804",
+   "digest": "8316ef2dd4e0a93031acebd65a0683a9cb35dd33efc87fc04c556572a4a5bccd",
    "path": "scripts/corpt.cob"
   },
   {
    "kind": "data",
-   "digest": "a629d919c9efb1af3e314d791e89c649aeb28bc028fdfac7333a017914584369",
+   "digest": "51c0591abb78f3187be0de7b3fe8c01eeb8025618c5047471ca22c4a91e078f8",
    "path": "scripts/corpyro.cob"
   },
   {
    "kind": "data",
-   "digest": "f8732e3aa0134c48e11041e87d9d61ac35eb9ece00ad39b5b72adce7aee1f4c5",
+   "digest": "f2b4bd81e58f89ea0d6a58f2e537fdd78281e4cb09265decf8ae61fd01914433",
    "path": "scripts/corraid.cob"
   },
   {
    "kind": "data",
-   "digest": "33142a0ab972df1e60c97133792e3b46e69bbf6d7483e5d057f51085f7f58fec",
+   "digest": "07cf9c5eed174fb16a6b96542354eb2accef87491c8b7000815badfeacb2e6d0",
    "path": "scripts/correap.cob"
   },
   {
    "kind": "data",
-   "digest": "49ae53e5bb3a60097ae40214691f1d6b7a0a04e8775de98848e006a3bcd89b48",
+   "digest": "e7c7dc31bd0f0605f722792d46830bf310f74395af2a8f89681b8826c5e69f4f",
    "path": "scripts/corroach.cob"
   },
   {
    "kind": "data",
-   "digest": "87fba5ce297c2c5c4ca779e654fa24592aefb1db442dc1b2c0cc0ce42638d3c1",
+   "digest": "fcbb0ad26251de43bbfbfc3c6472b9a4511d449dd3326d0cc99dfd728258d4da",
    "path": "scripts/corroy.cob"
   },
   {
    "kind": "data",
-   "digest": "0142e67c588e3da2a1ef9ca0ca1a53a6deefc8da4b961b98e9c26a6d6e20f86c",
+   "digest": "df58ce22a4524b717019cad43a68aee6f464c0183080b442635884058f105c6f",
    "path": "scripts/corseal.cob"
   },
   {
    "kind": "data",
-   "digest": "51fc1ef86b24ee518c1e3211981dad83ca4c6ae640f2558056ff12f2e31e0073",
+   "digest": "7b2b746ede8ed47248ca30bd4cad081917b0f2aff2805134686868e5bf8724ab",
    "path": "scripts/corsent.cob"
   },
   {
    "kind": "data",
-   "digest": "1520ecc5741de2b62abf483d8015392b24cf60dae46a9dd11f9b0f03ee0ae01f",
+   "digest": "658ae47a4804c2d03dd9a5f9f64d156425c1074a64369e71ca85be063c8028cc",
    "path": "scripts/corshad.cob"
   },
   {
    "kind": "data",
-   "digest": "caae06c8ddc1179b28acd2090862f8f4fde9c0dbb91bb4286be8d02ab6c0479e",
+   "digest": "498aa1484fbf5da1b48c75d2f4c4d496cd38d0aae8ee181158d704d339e8c511",
    "path": "scripts/corshark.cob"
   },
   {
    "kind": "data",
-   "digest": "ae0a47370ec3ab681872ac3195a191b8667e49f13b76a24b81588a679b21ddb8",
+   "digest": "5ee636e8a8437c647031771d9e44357e29fa3d91ebf8873d7bb1254c27314d24",
    "path": "scripts/corsjam.cob"
   },
   {
    "kind": "data",
-   "digest": "7a51aa441a930b596230bb15816089e74b53dae75360c5d653e5e232d507ad06",
+   "digest": "251803acc32b8021d84790e1ad764d76a3e350499f00286b2fda99f46c60bf30",
    "path": "scripts/corspec.cob"
   },
   {
    "kind": "data",
-   "digest": "4f00ce4c75e87c0aefcc32d99d4d25331e733dcdda3289523a4f40bf209574c2",
+   "digest": "ee698eebbde95d67621ca78924ad6aea8650996d6c74c6851b018fff8efb63e9",
    "path": "scripts/corspy.cob"
   },
   {
    "kind": "data",
-   "digest": "763bb537b38b6b17f30a4279695f3c66c31f56609a37ae1168f084c2f9222e64",
+   "digest": "3e4634ebccc104d295d0276a1073e25ebce632695358d98f048a5ce7cb285025",
    "path": "scripts/corssub.cob"
   },
   {
    "kind": "data",
-   "digest": "083db66668cd39cb9a5fe012552c53b284d895262d906bbf906dcc1415ec46f8",
+   "digest": "4e07f2963aad5256a97cbf194a79fb2a19ce77394d05d49bd3deeee96a7967c1",
    "path": "scripts/corstorm.cob"
   },
   {
    "kind": "data",
-   "digest": "2f68d003884906882c1854a7de9c81f5be604aaa9155d5a018e5f8e9a10211e4",
+   "digest": "76acc1f5b525ea2de1698ace41c378599724f45d1ce0287a346262f14a0a989a",
    "path": "scripts/corsub.cob"
   },
   {
    "kind": "data",
-   "digest": "40b5302923970517edced9db0c68cd423cc2d5c9b7d2e44fafaeebca59788222",
+   "digest": "79ac7b473b6b90dc36208b15c37e0d4de2d6d2d285e1b97f7ee10c041a08a807",
    "path": "scripts/corsumo.cob"
   },
   {
    "kind": "data",
-   "digest": "2eb46f4f467e066263d677a5aac696b5a47c6b773f52f42b8ed3851f3b86fa99",
+   "digest": "980735fb60013ed13f23dd5c819b74f20605bafb13e1d9b924cd74fc97ad878c",
    "path": "scripts/corthud.cob"
   },
   {
    "kind": "data",
-   "digest": "7659652cc8de2afdcf91cb6a73d940cabf4a956922b04d379bfb79caea118b04",
+   "digest": "e11df69ccfeca6bd2a1f2a266553ffcb4709417448280c2f9c9f10ae71bd4e43",
    "path": "scripts/cortitan.cob"
   },
   {
    "kind": "data",
-   "digest": "ca2b63d2e1cd52991727cf1c0da2d5f3cf60b672088aac77ac051139ad844fd6",
+   "digest": "cbaedf2f86fcf148ac9b2380a6150bd5eb47e32d2f4cf95e16948a0b9c00f3d9",
    "path": "scripts/cortship.cob"
   },
   {
    "kind": "data",
-   "digest": "8b33b33c679dc4c4118cf4320680d19c9c44d415e62d4613672ae79be0c34ba1",
+   "digest": "6d64a3ea5a3ce1c06135499cee69a867bf56fa37b9327562d1c5a60861e4ed28",
    "path": "scripts/corvalk.cob"
   },
   {
    "kind": "data",
-   "digest": "00748c6ebbc4b398bec3c423df423745cab9644f3be17b9660dd215d656a9a23",
+   "digest": "6e0571e876ff1ba3412546955089f2485c74d21ce16a9e24d2cbc4975e34f38c",
    "path": "scripts/corvamp.cob"
   },
   {
    "kind": "data",
-   "digest": "287f6d25e1e242346fcda885cbf94444bed344d8dce8f2b294c67c3bd856fa12",
+   "digest": "3f5502ec8544688c6f7230c075dfe208d8fe66d8156309d513ac101c5aadea42",
    "path": "scripts/corveng.cob"
   },
   {
    "kind": "data",
-   "digest": "9dcb446c5881f7136c569ac9d93008cb16f9177c16a9f5abbcc5d9ee706f330f",
+   "digest": "c316c8e2b0b4e6d89cfd41c05c83afbea5782ed851da263598604006ed5b50e3",
    "path": "scripts/corvoyr.cob"
   },
   {
    "kind": "data",
-   "digest": "25d1c1943f98774378f8ad355078ee1d0651594ab00cf1d7c46f02a5305c2a1e",
+   "digest": "77d5b0d6926b631e5b17ed6d62d4c4ddaca2eadc7848d4e1c5afe56208b25f3c",
    "path": "scripts/corvrad.cob"
   },
   {
    "kind": "data",
-   "digest": "1450b97d5a0a11f5ebfe2bf34da689e66be893b25bbee0fee16ccedb014da088",
+   "digest": "c55ac62a43b6caec26084fe78b5952bf95e540de76c61313d1dc3d5ae976629f",
    "path": "scripts/corvroc.cob"
   },
   {
