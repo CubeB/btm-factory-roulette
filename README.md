@@ -8,9 +8,10 @@ of units: you roll for them.
   one roll at a time.
 - Both cost metal and energy. If you have enough, you get the roll at once. If not, it joins the factory's queue and is nanolathed.
 - A rolled unit is Scrap, Standard, Refined, Advanced, Prototype or Legendary. Its modifiers (damage, armour, fire rate, speed,
-  self-repair, build speed) show in its name and on its model. Scrap is the weakest, but costs 70% less to build (it leaves no wreck). The better ones cost no more than usual.
+  self-repair, build speed) show in its name and on its model. Scrap is the weakest, but costs 70% less to build (it leaves no wreck). The better ones cost no more than usual. Level 2 aircraft never get a speed boost.
 - One Roll in ten is a better construction unit.
-- Units earn ranks at 3, 8 and 15 kills. A Legendary's kills count twice.
+- Since 0.12.0 units no longer earn ranks here: that is a mod of its own, [Veterans](https://github.com/HectorBailey/btm-veterans). Load it after this one
+  to play with both. Don't use it with an older Factory roulette, which has ranks itself.
 
 It covers the Level 1 and Level 2 Kbot labs, vehicle plants, aircraft plants and shipyards of both sides: 124 units. Hovercraft, seaplanes and
 the Krogoth Gantry are as in the normal game. Saved games are untested, and a computer opponent doesn't roll.

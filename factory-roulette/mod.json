@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Factory roulette",
- "version": "0.11.0",
+ "version": "0.12.0",
  "requires": {
   "layout": 1,
   "hooks": 1,
@@ -10,7 +10,7 @@
  "parts": [
   {
    "kind": "module",
-   "digest": "73a285e440d41074918418540f10ca7e43b9686546a935f8c02325825dc76743",
+   "digest": "2e491042a31e44477893e29e69987aa0bc24a8c88b30fd15a80e1233a38b10ad",
    "name": "slots.wasm",
    "fuel_budget": 8000000,
    "imports": [
@@ -23,7 +23,7 @@
   },
   {
    "kind": "lua",
-   "digest": "95f252a0adb8ee739dc9c2bef125d8e7183d6063438a01c994e0f38970e422f0",
+   "digest": "392e8ca898204c3429d9b93bea740dca4f62e5a99907ba3a0560562abda6ad9c",
    "name": "panel.lua",
    "synced": false
   },
@@ -1377,7 +1377,7 @@
   },
   {
    "kind": "data",
-   "digest": "2cdd2287ef47bb58ffb89299de5a03ee090b35192c3c4e312d9cfb07ac1b5139",
+   "digest": "5962bdc7bd2bfe8dc139d4bdce95ece788d555a8dc66b513dccd503c31d0dad7",
    "path": "roulette/armawac.gaf",
    "synced": false
   },
@@ -1773,7 +1773,7 @@
   },
   {
    "kind": "data",
-   "digest": "72dda2cb8041e8f2254e726eef84c46ed6ae2c584604ef8fa15851dc7d6ec8d1",
+   "digest": "aa5851cd1d209edc927dbd9e4e825cbd6ba090ae7e84e3f9fbcb36ffabc34385",
    "path": "roulette/corawac.gaf",
    "synced": false
   },
@@ -2313,5 +2313,5 @@
   366,
   416
  ],
- "store": 176128
+ "store": 151552
 }

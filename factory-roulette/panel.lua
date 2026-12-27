@@ -18,7 +18,7 @@ local FACTORIES = {
   {name = "CORASY", builder = "CORACSUB", units = {"CORSHARK", "CORCRUS", "CORMSHIP", "CORBATS", "CORARCH", "CORSSUB", "CORCARRY", "CORSJAM"}, level = 2},
 }
 local LOOKS = {
-  {[10] = 0, [64] = 1, [130] = 2, [136] = 3, [144] = 4, [202] = 5, [210] = 6, [216] = 7, [282] = 8, [346] = 9},
+  {[10] = 0, [64] = 1, [130] = 2, [136] = 3, [144] = 4, [202] = 5, [210] = 6, [216] = 7, [282] = 8, [346] = 9, [274] = 10, [338] = 11},
   {[34] = 0, [40] = 1, [10] = 2, [64] = 3, [160] = 4, [130] = 5, [136] = 6, [144] = 7, [226] = 8, [232] = 9, [240] = 10, [202] = 11, [210] = 12, [216] = 13, [298] = 14, [306] = 15, [312] = 16, [282] = 17, [362] = 18, [370] = 19, [376] = 20, [346] = 21},
   {[3] = 0, [5] = 1, [9] = 2, [6] = 3, [10] = 4, [12] = 5, [64] = 6, [129] = 7, [130] = 8, [132] = 9, [136] = 10, [144] = 11, [195] = 12, [197] = 13, [201] = 14, [209] = 15, [198] = 16, [202] = 17, [210] = 18, [204] = 19, [212] = 20, [216] = 21, [263] = 22, [267] = 23, [275] = 24, [269] = 25, [277] = 26, [281] = 27, [270] = 28, [278] = 29, [282] = 30, [284] = 31, [327] = 32, [331] = 33, [339] = 34, [333] = 35, [341] = 36, [345] = 37, [334] = 38, [342] = 39, [346] = 40, [348] = 41},
 }
@@ -207,7 +207,6 @@ end
 
 -- ---- hearing and saying
 
-local built = {}  -- by unit number, how many units a builder of the player's has been seen to finish
 local outbox, sentTick = {}, -1
 local state, fresh = {}, {}  -- by factory type: what the player's factories of it hold, and true when what was rolled hasn't been seen
 local heard, asked = {}, {}  -- by factory: the words being heard, the tick it was last asked
@@ -326,7 +325,7 @@ Client.on("frame", function()
       end
     end
   end
-  for _, known in ipairs({from, heard, asked, lines, kinds, built}) do
+  for _, known in ipairs({from, heard, asked, lines, kinds}) do
     for id in pairs(known) do
       if not here[id] then known[id] = nil end
     end
@@ -515,7 +514,7 @@ local function drawWindow(ui)
   if not shut then
     local tx = px + PICTURE + 16
     write(TITLE, tx, py, name)
-    Draw.text(tx, py + 19, tierOf(v) == LEGENDARY and tier.name .. ", ranks up fast" or tier.name, tier.color)
+    Draw.text(tx, py + 19, tier.name, tier.color)
     for i, l in ipairs(linesOf(v)) do Draw.text(tx, py + 26 + 14 * i, l.text, l.color) end
     Draw.text(tx, py + 90, priceOf(v) .. " to build", tierOf(v) == SCRAP and GOOD or GREY)
     steel(tx, py + PICTURE - 20, "Discard", function() settle(factory, SAY_DISCARD, 1) end)
@@ -540,47 +539,6 @@ local function drawWindow(ui)
       if not there then edge(cx, sy, CELL, CELL, GREY) end
       place(cx, sy, CELL, CELL, function() settle(factory, SAY_KEEP, builder and 1 or k) end,
         there and {{"Replace " .. select(3, nameOf(there)), "with " .. name}, {linesOf(there)[1], linesOf(there)[2]}, {linesOf(there)[3], TIERS[tierOf(there)].name}} or {{"Open slot", "Put " .. name .. " here"}, {}, {}})
-    end
-  end
-end
-
--- ---- veterans: chevrons over a unit for its kills, or for what it has built (slots.c has the same numbers)
-
-local KILLS_FOR, BUILT_FOR, RANKS = {3, 8, 15}, {5, 12, 25}, {"Veteran", "Elite", "Heroic"}
-local CREAM, DARK = nearest({232, 226, 176}), nearest({20, 22, 14})
-local working = {}  -- by builder, what it was building when last seen
-
-local function rankOf(id, kills)
-  local v, need = from[id], KILLS_FOR
-  if v and v & 15 == BUILDER then kills, need = built[id] or 0, BUILT_FOR end
-  local n, rank = v and tierOf(v) == LEGENDARY and kills * 2 or kills, 0
-  while need[rank + 1] and n >= need[rank + 1] do rank = rank + 1 end
-  return rank, kills, need == BUILT_FOR
-end
-
--- What the player's own builders finish is seen by looking: what one was at is no longer being built.
-local function watch_builders(u)
-  local building = {}
-  for i = 1, u.n do building[u.id[i]] = u.building[i] end
-  for id, v in pairs(from) do
-    if v & 15 == BUILDER and building[id] == false then
-      local o = View.orders(id, {"target"})
-      local now = o.n > 0 and o.target[1] or 0
-      local was = working[id]
-      if was and building[was] == false then built[id], working[id], was = (built[id] or 0) + 1, nil, nil end
-      if building[now] then working[id] = now elseif was and was ~= now then working[id] = nil end
-    end
-  end
-end
-
-local function chevrons(x, y, rank)
-  for r = 0, rank - 1 do
-    local top = y - r * 4
-    for i = 0, 4 do
-      for _, at in ipairs({x - 1 - i, x + i}) do Draw.rect(at, top + i - 1, at + 1, top + i + 3, DARK) end
-    end
-    for i = 0, 3 do
-      for _, at in ipairs({x - 1 - i, x + i}) do Draw.rect(at, top + i, at + 1, top + i + 2, CREAM) end
     end
   end
 end
@@ -616,40 +574,15 @@ end)
 
 -- Over the units, at the corner of the ground each stands on. A factory says when a roll is done and waits to be looked at.
 Client.on("draw", function()
-  local u = View.units({"id", "type", "x", "y", "z", "kills", "building"})
-  watch_builders(u)
+  local u = View.units({"id", "type", "x", "y", "z"})
   for i = 1, u.n do
     local s = holds(u.id[i])
     if s and s.rolled and not (open and kinds[open] == kinds[u.id[i]]) then
       local x, y = UI.toScreen(u.x[i], u.y[i], u.z[i])
       if x then write(TITLE, math.floor(x), math.floor(y) - 6, "Roll ready", true) end
     end
-    local rank = u.building[i] and 0 or rankOf(u.id[i], u.kills[i])
-    if rank > 0 then
-      local x, y = UI.toScreen(u.x[i], u.y[i], u.z[i])
-      local w, h = size_of(u.type[i])
-      if x then chevrons(math.floor(x) + 8 * w, math.floor(y) - 8 * h, rank) end
-    end
   end
 end)
-
--- The rank of the unit under the pointer, at the right end of the bar: over the words that the game or drawHover has there.
-local function drawRank(state)
-  local u = View.units({"id", "kills", "building"})
-  for i = 1, u.n do
-    if u.id[i] == state.hover and not u.building[i] then
-      local rank, n, builds = rankOf(u.id[i], u.kills[i])
-      if rank == 0 then return false end
-      local y, words = state.screenH - 32, {RANKS[rank], ("%d %s"):format(n, builds and "built" or "kills")}
-      Draw.clip(578, y + 1, 640, state.screenH)
-      Draw.image(bar, 129, y)
-      Draw.clip()
-      for k, text in ipairs(words) do Draw.text(636 - consoleWidth(text), y + 4 + 13 * (k - 1), text, k == 1 and CREAM or GREY) end
-      return true
-    end
-  end
-  return false
-end
 
 local named = false  -- whether the bar at the bottom had words of ours in the last frame
 
@@ -692,9 +625,6 @@ Client.on("drawscreen", function()
   local v = ui.hover and from[ui.hover]
   if v and px >= 128 then
     drawHover(ui, v)
-    drawRank(ui)
-    named = true
-  elseif ui.hover and px >= 128 and drawRank(ui) then
     named = true
   elseif before and not ui.hover and px >= 128 then
     -- the unit walked away from under the pointer: the game wiped its own words before ours were drawn a last time
