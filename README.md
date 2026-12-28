@@ -23,3 +23,5 @@ You need your own copy of Total Annihilation, and everyone in a match needs the 
   [user guide](https://github.com/ozgb/btm/blob/v0.2.0/USER_GUIDE.md#loading-a-mod) says, with `--mod-set`.
 
 The game, and the models, scripts, pictures and sounds that the mod is made from: Total Annihilation, by Cavedog Entertainment.
+
+The source is in this repo too: see [DEVELOPING.md](DEVELOPING.md).

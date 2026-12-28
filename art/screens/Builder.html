@@ -1,0 +1,17 @@
+Construction Kbot rolls
+<div style="width:1280px;height:800px;overflow:hidden;background:#000"><div class="px tile" style="position:relative;width:640px;height:400px;transform:scale(2);transform-origin:0 0;color:#cbcbcb;font:11px/13px Console,monospace">
+<h1 class="t" style="position:absolute;left:-6px;top:-10px">A re-roll can improve your construction Kbot</h1>
+<div class="px conladder" style="position:absolute;left:-6px;top:12px;width:612px;height:100px" role="img" aria-label="The construction Kbot from Scrap to Legendary"></div>
+<div style="position:absolute;left:-6px;top:116px;width:612px;display:grid;grid-template-columns:repeat(6,102px);text-align:center"><sc-for list="{{t}}" as="x" hint-placeholder-count="6"><div style="width:98px"><div style="color:{{x.c}}">{{x.n}}</div><div>{{x.a}}</div><div>{{x.b}}</div><div>{{x.d}}</div></div></sc-for></div>
+<h2 class="t" style="position:absolute;left:-6px;top:186px">Its own parts</h2>
+<div style="position:absolute;left:-6px;top:206px;width:612px;display:grid;grid-template-columns:repeat(4,153px)"><sc-for list="{{p}}" as="x" hint-placeholder-count="4"><div class="px conparts" style="width:96px;height:96px;background-position:{{x.x}}"></div></sc-for></div>
+<div style="position:absolute;left:-6px;top:306px;width:612px;display:grid;grid-template-columns:repeat(4,153px)"><sc-for list="{{p}}" as="x" hint-placeholder-count="4"><div style="width:140px"><div class="t">{{x.n}}</div><div>{{x.t}}</div></div></sc-for></div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+/*GEN*/
+class Component extends DCLogic {
+  renderVals(){const L=[['-22% build','-15% speed'],['Original'],['+16% build'],['+27% build','+20% speed'],['+44% build','+35% armour','+31% speed'],['+70% build','+58% armour','+9 repair/s']];
+  return{t:TIERS.map((T,i)=>({n:T.n,c:T.c,a:L[i][0]||'',b:L[i][1]||'',d:L[i][2]||''})),p:[['Build speed','Extra nano emitter on each side'],['Armour','Plates over the roof'],['Speed','Twin exhausts at the back'],['Self-repair','Nano tank behind the roof']].map(([n,t],i)=>({n,t,x:-153*i+'px 0'}))}}
+}
+</script>

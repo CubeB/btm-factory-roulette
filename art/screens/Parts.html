@@ -1,0 +1,14 @@
+Parts for each modifier
+<div style="width:1280px;height:960px;overflow:hidden;background:#000"><div class="px tile" style="position:relative;width:640px;height:480px;transform:scale(2);transform-origin:0 0;color:#cbcbcb;font:11px/13px Console,monospace">
+<h1 style="position:absolute;left:-6px;top:-10px;margin:0;font:14px/16px Title,sans-serif;font-weight:normal">Each modifier adds a part you can see</h1>
+<div style="position:absolute;left:-6px;top:14px;width:142px;height:400px"><sc-for list="{{rows}}" as="r" hint-placeholder-count="5"><div style="height:76px;box-sizing:border-box;padding-top:4px"><div style="font:14px/16px Title,sans-serif;color:#dcdcae">{{r.n}}</div><div>{{r.t}}</div></div></sc-for></div>
+<div class="px sheet" style="position:absolute;left:142px;top:14px;width:468px;height:380px" role="img" aria-label="Six Kbot Lab units, each with the five parts"></div>
+<div style="position:absolute;left:142px;top:398px;width:468px;display:grid;grid-template-columns:repeat(6,78px);text-align:center"><span>Peewee</span><span>Flea</span><span>Rocko</span><span>Hammer</span><span>Jethro</span><span>Warrior</span></div>
+<div style="position:absolute;left:-6px;top:420px;width:610px;color:#cbcbcb">Painted bands show the rarity (Advanced here). The parts turn and swing with the arm or body they sit on.</div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":960}}'>
+class Component extends DCLogic {
+  renderVals(){return{rows:[{n:'Damage',t:'Longer barrels with a round muzzle brake'},{n:'Rate of fire',t:'A second barrel and ammo box on each gun'},{n:'Armour',t:'Sloped shoulder plates that wear the team colour'},{n:'Speed',t:'Twin exhausts and a vent on the back'},{n:'Self-repair',t:'Small nano tank across the back'}]}}
+}
+</script>

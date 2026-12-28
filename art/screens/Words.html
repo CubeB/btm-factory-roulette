@@ -1,0 +1,14 @@
+The naming words
+<div style="width:1280px;height:580px;overflow:hidden;background:#000"><div class="px tile" style="position:relative;width:640px;height:290px;transform:scale(2);transform-origin:0 0;color:#cbcbcb;font:11px/13px Console,monospace">
+<h1 style="position:absolute;left:-6px;top:-10px;margin:0;font:14px/16px Title,sans-serif;font-weight:normal">The first word is the strongest modifier</h1>
+<div style="position:absolute;left:-6px;top:16px;width:612px"><div style="display:grid;grid-template-columns:repeat(6,102px);height:22px"><span></span><sc-for list="{{heads}}" as="h" hint-placeholder-count="5"><span style="color:{{h.c}}">{{h.n}}</span></sc-for></div>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="5"><div style="display:grid;grid-template-columns:repeat(6,102px);height:30px;align-items:center;border-top:1px solid #4a4b40"><span>{{r.n}}</span><sc-for list="{{r.w}}" as="w" hint-placeholder-count="5"><span style="font:14px/16px Title,sans-serif;opacity:{{w.o}}">{{w.t}}</span></sc-for></div></sc-for></div>
+<div style="position:absolute;left:-6px;top:230px;color:#cbcbcb">Standard units keep their plain name. Scrap units never get self-repair.</div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":580}}'>
+/*GEN*/
+class Component extends DCLogic {
+  renderVals(){const I=[0,2,3,4,5],L=['Damage','Armour','Rate of fire','Speed','Build speed','Self-repair'];return{heads:I.map(i=>TIERS[i]),rows:MODS.map((m,j)=>({n:L[j],w:I.map(i=>({t:m.w[i]||'None',o:m.w[i]?1:.35}))}))}}
+}
+</script>

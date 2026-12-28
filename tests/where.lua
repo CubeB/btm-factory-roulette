@@ -1,0 +1,1 @@
+local f = 0 Client.on("frame", function() f = f + 1 if f == 5 then local u = View.units({"type", "own", "x", "z"}) for i = 1, u.n do Client.log((u.own[i] and "mine " or "theirs ") .. UnitDefs[u.type[i]].unitname .. " " .. u.x[i] .. " " .. u.z[i]) end end end)

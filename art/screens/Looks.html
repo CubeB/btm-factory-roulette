@@ -1,0 +1,19 @@
+Rarity and faults
+<div style="width:1280px;height:960px;overflow:hidden;background:#000"><div class="px tile" style="position:relative;width:640px;height:480px;transform:scale(2);transform-origin:0 0;color:#cbcbcb;font:11px/13px Console,monospace">
+<h1 style="position:absolute;left:-6px;top:-10px;margin:0;font:14px/16px Title,sans-serif;font-weight:normal">One Hammer at every rarity</h1>
+<div class="px ladder" style="position:absolute;left:-6px;top:14px;width:612px;height:100px" role="img" aria-label="The Hammer from Scrap to Legendary"></div>
+<div style="position:absolute;left:-6px;top:116px;width:612px;display:grid;grid-template-columns:repeat(6,102px)"><sc-for list="{{tiers}}" as="t" hint-placeholder-count="6"><div style="width:98px;text-align:center"><div style="font:11px/16px Console,monospace;color:{{t.c}}">{{t.n}}</div><div style="padding:0 3px">{{t.t}}</div></div></sc-for></div>
+<div style="position:absolute;left:-6px;top:180px">At match size. The ring shows only when you select or point at a unit</div>
+<div class="px walk" style="position:absolute;left:-6px;top:196px;width:612px;height:70px" role="img" aria-label="The six Hammers on grass at game size"></div>
+<h2 style="position:absolute;left:-6px;top:280px;margin:0;font:14px/16px Title,sans-serif;font-weight:normal">Scrap units wear their faults</h2>
+<div class="px faults" style="position:absolute;left:-6px;top:302px;width:448px;height:92px" role="img" aria-label="Four units with rusty faults"></div>
+<div style="position:absolute;left:-6px;top:397px;width:448px;display:grid;grid-template-columns:repeat(4,112px)"><sc-for list="{{faults}}" as="f" hint-placeholder-count="4"><div style="width:108px;text-align:center"><div style="font:14px/16px Title,sans-serif;color:#d8743c">{{f.n}}</div><div style="padding:0 3px">{{f.t}}</div></div></sc-for></div>
+<div style="position:absolute;left:456px;top:302px;width:150px;color:#cbcbcb;line-height:14px">Rust is only used for faults, so a Scrap unit is easy to spot. Advanced is cyan, not blue, so it stays clear of Arm blue.</div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":960}}'>
+class Component extends DCLogic {
+  renderVals(){return{tiers:[['Scrap','#d8743c','Two rusty faults'],['Standard','#f6f5ec','The original'],['Refined','#62d84c','One part, green bands'],['Advanced','#3cd7ff','Two parts, cyan bands'],['Prototype','#c46cff','Three parts, purple bands'],['Legendary','#ffbe1e','Three parts and gold fins']].map(([n,c,t])=>({n,c,t})),
+  faults:[['Feeble Peewee','Bent, patched gun'],['Jammed Hammer','Twisted ammo feed'],['Flimsy Jethro','Loose plate, rusty patch'],['Limping Peewee','Splint on one leg']].map(([n,t])=>({n,t}))}}
+}
+</script>

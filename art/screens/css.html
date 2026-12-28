@@ -1,0 +1,18 @@
+<style>
+@font-face{font-family:Console;src:url(@console.woff2@)}
+@font-face{font-family:Title;src:url(@title.woff2@)}
+@font-face{font-family:Label;src:url(@label.woff2@)}
+body{margin:0}
+.px{image-rendering:pixelated}
+.frame{background:url(@frame.png@)}.cards{background:url(@cards.png@)}.slots{background:url(@slots.png@)}.field{background:url(@field.png@)}
+.patch{background:url(@patch.png@)}.back{background:url(@back.png@)}.wide{background:url(@platewide.png@)}
+.tile{border:20px solid transparent;border-image:url(@tile.png@) 20 fill repeat;box-sizing:border-box}
+.ord{border:0;padding:0;width:54px;height:30px}
+.buy{background:url(@buya.png@)}.buy:active{background:url(@buyb.png@)}.buy:disabled{background:url(@buyc.png@)}
+.roll{background:url(@rolla.png@)}.roll:active{background:url(@rollb.png@)}.roll:disabled{background:url(@rollc.png@)}.ord:disabled{cursor:default}
+.dlg{background:url(@dlg.png@);border:0;padding:0;width:80px;height:20px;font:14px/18px Title,sans-serif}.dlg:hover{background-image:url(@dlglit.png@)}
+.bar{background:url(@bar.png@)}.t{font:14px/14px Title,sans-serif;font-weight:normal;margin:0}.l{font:12px/12px Label,sans-serif}
+button{cursor:pointer}button:focus-visible{outline:1px solid #fff}
+@keyframes flip{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>

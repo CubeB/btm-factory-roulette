@@ -1,0 +1,1 @@
+local f = 0 Client.on("frame", function() f = f + 1 if f % 300 == 100 then local u, n = View.units({"type", "own"}), {} for i = 1, u.n do local k = (u.own[i] and "mine " or "theirs ") .. UnitDefs[u.type[i]].unitname n[k] = (n[k] or 0) + 1 end local t = {} for k, c in pairs(n) do t[#t + 1] = k .. " " .. c end table.sort(t) Client.log(f .. " " .. table.concat(t, ", ")) end end)
