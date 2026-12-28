@@ -1,7 +1,7 @@
 {
  "format": 1,
  "name": "Factory roulette",
- "version": "0.12.0",
+ "version": "0.12.1",
  "requires": {
   "layout": 1,
   "hooks": 1,
@@ -10,7 +10,7 @@
  "parts": [
   {
    "kind": "module",
-   "digest": "2e491042a31e44477893e29e69987aa0bc24a8c88b30fd15a80e1233a38b10ad",
+   "digest": "9de2e9f264bd3c74722fbe6460e40f2f3c6c58952682d1ffc00adf14a28ca818",
    "name": "slots.wasm",
    "fuel_budget": 8000000,
    "imports": [
@@ -2313,5 +2313,5 @@
   366,
   416
  ],
- "store": 151552
+ "store": 669952
 }
